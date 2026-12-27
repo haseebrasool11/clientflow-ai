@@ -402,6 +402,27 @@ body.lock #botBubble,body.lock #roamBot{opacity:0!important;visibility:hidden!im
       </div><div class="case-actions"><button class="case-btn" data-detail="viva">View full case →</button><a class="case-btn alt" href="https://github.com/haseebrasool11/offline-viva-coach" target="_blank" rel="noopener">Open GitHub ↗</a></div>
     </article>
 
+
+    <article class="case rv">
+      <a class="cover cover-red" href="https://github.com/haseebrasool11/plan-to-code-robot" target="_blank" rel="noopener">
+        <span class="ring-deco"></span><span class="sticker a">🦾 Robotics</span><span class="sticker b">Safety Checked</span><svg class="mini-bot" viewBox="0 0 160 150" aria-hidden="true"><line x1="80" y1="18" x2="80" y2="42" stroke="#141310" stroke-width="7" stroke-linecap="round"/><circle cx="80" cy="14" r="10" fill="#f59e0b"/><rect x="24" y="40" width="112" height="88" rx="30" fill="#141310"/><rect x="38" y="54" width="84" height="58" rx="22" fill="#ccfbf1"/><circle class="eye" cx="63" cy="80" r="8" fill="#0d9488"/><circle class="eye" cx="97" cy="80" r="8" fill="#0d9488"/><path d="M62 98 Q80 112 98 98" fill="none" stroke="#141310" stroke-width="6" stroke-linecap="round"/><rect x="8" y="72" width="16" height="34" rx="8" fill="#0d9488"/><rect x="136" y="72" width="16" height="34" rx="8" fill="#ec4899"/></svg><span class="bigletter">R</span><span class="view">View on GitHub →</span>
+        <div class="phone"><div class="scr">
+          <div class="k">Plan-to-Code Robot</div>
+          <h4>Tell the robot. It writes the code.</h4>
+          <p>"Put the red cube in the box."</p>
+          <div class="score"><span>Plan</span><b>Generated</b></div>
+          <div class="score"><span>Safety check</span><b>PASS</b></div>
+          <div class="score"><span>Robot</span><b>Executes</b></div>
+        </div></div>
+      </a>
+      <h2>Plan-to-Code Robot. Plain English in, robot code out — checked before anything moves.</h2>
+      <p class="desc">A plain English instruction becomes a step-by-step plan, then generated Python robot code. A safety checker rejects unsafe commands, out-of-workspace moves and collision paths before the robot arm executes.</p>
+      <div class="metrics">
+        <div class="metric"><div class="num">5/5</div><div class="lab">tasks passed in tests</div></div>
+        <div class="metric"><div class="num">Python</div><div class="lab">planner, codegen, safety layer</div></div>
+      </div><div class="case-actions"><button class="case-btn" data-detail="robot">View full case →</button><a class="case-btn alt" href="https://github.com/haseebrasool11/plan-to-code-robot" target="_blank" rel="noopener">Open GitHub ↗</a></div>
+    </article>
+
     <article class="case rv">
       <div class="cover cover-teal">
         <span class="ring-deco"></span><span class="sticker a">👁 Computer Vision</span><span class="sticker b">Real-time Tracking</span><svg class="mini-bot" viewBox="0 0 160 150" aria-hidden="true"><line x1="80" y1="18" x2="80" y2="42" stroke="#141310" stroke-width="7" stroke-linecap="round"/><circle cx="80" cy="14" r="10" fill="#f59e0b"/><rect x="24" y="40" width="112" height="88" rx="30" fill="#141310"/><rect x="38" y="54" width="84" height="58" rx="22" fill="#ccfbf1"/><circle class="eye" cx="63" cy="80" r="8" fill="#0d9488"/><circle class="eye" cx="97" cy="80" r="8" fill="#0d9488"/><path d="M62 98 Q80 112 98 98" fill="none" stroke="#141310" stroke-width="6" stroke-linecap="round"/><rect x="8" y="72" width="16" height="34" rx="8" fill="#0d9488"/><rect x="136" y="72" width="16" height="34" rx="8" fill="#ec4899"/></svg><span class="bigletter">G</span><span class="view">Computer vision →</span>
@@ -622,7 +643,7 @@ function localAnswer(q){q=q.toLowerCase();
  if(/restaurant|cafe|food|order|foodpanda/.test(q))return 'For a restaurant or cafe, we can build a commission-free website of your own, a QR menu and a direct WhatsApp ordering system.';
  if(/demo|start|shuru/.test(q))return 'For a demo, fill in the form in the contact section or email your business name and what you need to growthwithhaseeb.ai@gmail.com. You will get a working demo plan first.';
  if(/haseeb|ceo|founder|kaun/.test(q))return 'Haseeb Rasool is the Founder & CEO of ClientFlow AI and an AI Engineer. His products include CareerPath AI, Offline Viva Coach, Gaze Tracker and AI Object Detection.';
- if(/product|careerpath|viva|gaze|vision/.test(q))return 'Real products: CareerPath AI, Offline Viva Coach, Gaze Tracker, AI Object Detection and Marks Prediction API. All of them are covered in the Work section of this page.';
+ if(/product|careerpath|viva|gaze|vision/.test(q))return 'Real products: CareerPath AI, Plan-to-Code Robot, Offline Viva Coach, Gaze Tracker, AI Object Detection and Marks Prediction API. All of them are covered in the Work section of this page.';
  if(/salam|hello|hi|assalam/.test(q))return 'Hello! I am the ClientFlow Bot. Website, booking, AI chatbot, automation or a demo — what can I help you with?';
  return 'ClientFlow AI builds website + booking, AI chatbot/RAG, automation, commission-free ordering and computer-vision systems for businesses. Tell me what type of business you run and I will suggest the exact system.'}
 async function askBot(q){addMsg(q,'me');const t=addMsg('','bot typing');t.innerHTML='<i></i><i></i><i></i>';
@@ -650,6 +671,7 @@ addEventListener('resize',()=>{if(panel.classList.contains('open'))msgs.scrollTo
 const DETAILS={
 careerpath:{k:'Case study · Live AI product',t:'CareerPath AI',p:'Students kept asking which career to choose. CareerPath AI turns that confusion into a structured product: 70 careers, required skills, roadmaps and clear next steps.',g:[['Problem','Career choice without a clear path'],['Built','FastAPI backend + React/TypeScript frontend'],['Result','Live public product covering 70 careers']],link:'https://careerpath-ai-rosy.vercel.app',label:'Open live product ↗'},
 viva:{k:'Case study · Voice AI',t:'Offline Viva Coach',p:'A speech-practice coach for students who freeze in vivas. It uses faster-whisper on the user own machine, so practice works without internet, account or cloud upload.',g:[['Problem','Speaking practice needs privacy and access'],['Built','Offline speech recognition + delivery scoring'],['Result','100% offline, open source on GitHub']],link:'https://github.com/haseebrasool11/offline-viva-coach',label:'Open GitHub ↗'},
+robot:{k:'Case study · Robotics',t:'Plan-to-Code Robot',p:'Tell the robot what to do in plain English. The system makes a plan, generates Python robot control code, runs a safety check that rejects unsafe commands, and only then does the robot arm execute.',g:[['Problem','Robots need code, people speak language'],['Built','Planner + Python code generator + safety checker'],['Result','5/5 test tasks passed, unsafe code rejected']],link:'https://github.com/haseebrasool11/plan-to-code-robot',label:'Open GitHub ↗'},
 vision:{k:'Case study · Computer vision',t:'Gaze Tracker & Object Detection',p:'Real-time vision systems: gaze estimation with MediaPipe and object detection with YOLO11n + OpenCV, built to run frame by frame in real environments.',g:[['Problem','Machines need to see reliably in real time'],['Built','MediaPipe gaze + YOLO11n/OpenCV detection'],['Result','Two working real-time vision systems']],link:'https://github.com/haseebrasool11',label:'View GitHub ↗'},
 write1:{k:'Writing · AI systems',t:'AI builds fast. Decide what to build first.',p:'The expensive mistake is building the wrong system quickly. ClientFlow starts with the customer, the money leak and the exact workflow — then chooses website, booking, chat or automation to fix that one problem.'},
 write2:{k:'Writing · Business',t:'Your customers are already on WhatsApp',p:'A business does not need another app customers will never install. It needs a website customers can find, booking they can complete, and WhatsApp follow-up where the conversation already happens.'},
