@@ -16,555 +16,215 @@
 <meta name="twitter:title" content="ClientFlow AI — Haseeb Rasool, Founder & CEO">
 <meta name="twitter:description" content="AI products, automation, computer vision and intelligent business systems.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ClientFlow AI","founder":{"@type":"Person","name":"Haseeb Rasool","jobTitle":"Founder & CEO, AI Engineer","sameAs":["https://www.linkedin.com/in/haseeb-rasool-ai","https://github.com/haseebrasool11","https://www.instagram.com/haseebrasoolbhatti"]},"email":"growthwithhaseeb.ai@gmail.com","telephone":"+923044126037","sameAs":["https://www.linkedin.com/in/haseeb-rasool-ai","https://github.com/haseebrasool11"]}</script>
-<style>
-:root{--bg:#f4f1ea;--ink:#141310;--muted:#6d675c;--line:#e2ddd2;--card:#fffdf8;--teal:#0d9488;--blue:#2563eb;--red:#c81e3a;--plum:#5b21b6;--amber:#d97706;--radius:28px}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-::selection{background:var(--teal);color:#fff}
-
-/* nav */
-header{position:fixed;top:14px;left:0;right:0;z-index:50}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;background:rgba(255,253,248,.82);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:999px;padding:9px 10px 9px 18px;box-shadow:0 12px 34px rgba(20,19,16,.08)}
-.logo{font-weight:800;letter-spacing:-.02em;font-size:18px}
-.logo span{color:var(--teal)}
-.links{display:flex;gap:24px;color:var(--muted);font-size:15px;font-weight:550}
-.links a:hover{color:var(--ink)}
-.pill{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-weight:650;font-size:15px;transition:transform .25s}
-.pill:hover{transform:translateY(-2px)}
-
-/* hero */
-.hero{padding:158px 0 40px}
-.who{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.who img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 8px 22px rgba(20,19,16,.18)}
-.who .name{font-weight:800;font-size:19px;letter-spacing:-.01em}
-.avail{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-weight:600;font-size:15px}
-.dot{width:9px;height:9px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 0 rgba(22,163,74,.5);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
-h1{font-size:clamp(42px,7.2vw,84px);line-height:1.02;letter-spacing:-.035em;font-weight:800;margin:34px 0 26px;max-width:1000px}
-h1 .rot{color:var(--teal);display:inline-block;min-width:5.2ch;transition:opacity .35s,transform .35s}
-h1 .rot.out{opacity:0;transform:translateY(14px)}
-.lead{font-size:clamp(18px,2.3vw,22px);color:#3d392f;max-width:760px}
-.lead b{color:var(--ink)}
-.see{display:inline-flex;gap:10px;align-items:center;margin-top:30px;font-weight:700;font-size:17px;border-bottom:2px solid var(--ink);padding-bottom:3px}
-.see .arr{display:inline-block;animation:bob 1.8s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(5px)}}
-
-/* marquee */
-.marquee{margin:64px 0 8px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;overflow:hidden;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.marquee .track{display:inline-block;animation:scroll 26s linear infinite;font-weight:750;font-size:18px;letter-spacing:-.01em;color:#8a8375}
-.marquee .track b{color:var(--ink)}
-.marquee span{margin:0 18px}
-@keyframes scroll{to{transform:translateX(-50%)}}
-
-/* cases */
-section{padding:64px 0}
-.case{margin-bottom:84px}
-.cover{position:relative;border-radius:var(--radius);overflow:hidden;min-height:480px;display:grid;place-items:center;padding:48px 24px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.case:hover .cover{transform:scale(.992)}
-.cover .view{position:absolute;top:22px;right:22px;background:rgba(255,255,255,.92);color:var(--ink);font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px;opacity:0;transform:translateY(-6px);transition:.35s;z-index:5}
-.case:hover .view{opacity:1;transform:none}
-.cover-red{background:radial-gradient(900px 520px at 20% 0%,#fb7185,transparent 55%),radial-gradient(800px 600px at 90% 110%,#7f1d2d,transparent 60%),linear-gradient(140deg,#e11d48,#881337)}
-.cover-plum{background:radial-gradient(900px 520px at 85% 0%,#c084fc,transparent 55%),radial-gradient(800px 600px at 0% 110%,#2e1065,transparent 60%),linear-gradient(140deg,#7c3aed,#3b0764)}
-.cover-teal{background:radial-gradient(900px 520px at 15% 0%,#5eead4,transparent 55%),radial-gradient(800px 600px at 95% 110%,#042f2e,transparent 60%),linear-gradient(140deg,#0d9488,#134e4a)}
-.bigletter{position:absolute;font-size:clamp(280px,42vw,520px);font-weight:900;color:rgba(255,255,255,.14);letter-spacing:-.05em;line-height:1;user-select:none}
-.browser{position:relative;width:min(680px,92%);background:#fff;border-radius:18px;box-shadow:0 40px 90px rgba(0,0,0,.35);overflow:hidden;animation:float 7s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-12px)}}
-.browser .bar{display:flex;gap:7px;align-items:center;padding:13px 16px;border-bottom:1px solid #eee;background:#fafafa}
-.browser .bar i{width:11px;height:11px;border-radius:50%;background:#e5e7eb;display:block}
-.browser .bar i:first-child{background:#f87171}.browser .bar i:nth-child(2){background:#fbbf24}.browser .bar i:nth-child(3){background:#34d399}
-.browser .url{margin-left:10px;background:#f1f5f9;border-radius:8px;padding:4px 12px;font-size:13px;color:#64748b;font-weight:600}
-.screen{padding:30px 32px 36px;min-height:270px;position:relative}
-.slide{position:absolute;inset:30px 32px;opacity:0;transform:translateY(16px);transition:.7s cubic-bezier(.2,.8,.2,1);pointer-events:none}
-.slide.on{opacity:1;transform:none;position:relative;inset:auto}
-.slide .k{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
-.slide h4{font-size:30px;letter-spacing:-.025em;line-height:1.12;margin:10px 0}
-.slide p{color:#64748b;font-size:16px;max-width:460px}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
-.chips span{background:#f0fdfa;border:1px solid #99f6e4;color:#0f766e;font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px}
-.dots{position:absolute;bottom:18px;left:32px;display:flex;gap:7px}
-.dots i{width:8px;height:8px;border-radius:50%;background:#e2e8f0;display:block;transition:.3s}
-.dots i.on{background:var(--teal);width:24px;border-radius:99px}
-.phone{position:relative;width:270px;background:#171321;border-radius:42px;padding:14px;box-shadow:0 40px 90px rgba(0,0,0,.45);animation:float 8s ease-in-out infinite;transform:rotate(-3deg)}
-.phone .scr{background:linear-gradient(180deg,#241b3a,#171321);border-radius:32px;padding:28px 22px;color:#fff;min-height:440px}
-.phone .k{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#c4b5fd}
-.phone h4{font-size:25px;letter-spacing:-.02em;line-height:1.15;margin:12px 0 8px}
-.phone p{color:#cbd5e1;font-size:14px}
-.wave{display:flex;align-items:center;gap:4px;height:74px;margin:28px 0}
-.wave i{flex:1;background:linear-gradient(180deg,#c084fc,#7c3aed);border-radius:99px;animation:wave 1.15s ease-in-out infinite}
-@keyframes wave{50%{transform:scaleY(.35)}}
-.score{display:flex;justify-content:space-between;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px 16px;margin-top:12px;font-size:14px}
-.score b{font-size:19px}
-.vision{position:relative;width:min(640px,94%);background:#06231f;border:1px solid rgba(94,234,212,.35);border-radius:20px;box-shadow:0 40px 90px rgba(0,0,0,.4);padding:26px;color:#ccfbf1;overflow:hidden;animation:float 7.5s ease-in-out infinite}
-.vision .scan{position:absolute;left:0;right:0;height:90px;background:linear-gradient(180deg,transparent,rgba(45,212,191,.22),transparent);animation:scan 3.4s ease-in-out infinite}
-@keyframes scan{0%,100%{top:-90px}50%{top:100%}}
-.face{width:150px;height:150px;margin:14px auto;border:2px dashed rgba(94,234,212,.7);border-radius:24px;position:relative}
-.face:before,.face:after{content:"";position:absolute;width:16px;height:16px;border-radius:50%;background:#2dd4bf;top:52px;box-shadow:0 0 18px #2dd4bf}
-.face:before{left:36px}.face:after{right:36px}
-.face .mouth{position:absolute;left:50%;bottom:34px;width:52px;height:24px;border-bottom:4px solid #5eead4;border-radius:50%;transform:translateX(-50%)}
-.vtags{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
-.vtags span{border:1px solid rgba(94,234,212,.5);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700}
-.case h2{font-size:clamp(28px,4.4vw,44px);letter-spacing:-.03em;line-height:1.12;margin:34px 0 14px;max-width:920px}
-.case .desc{font-size:19px;color:#3d392f;max-width:760px}
-.metrics{display:flex;gap:56px;flex-wrap:wrap;margin-top:28px}
-.metric .num{font-size:44px;font-weight:800;letter-spacing:-.03em}
-.metric .lab{color:var(--muted);font-weight:600;max-width:190px}
-
-/* dark statement */
-.dark{background:var(--ink);color:#f5f1e8;border-radius:36px;padding:clamp(40px,7vw,84px);margin:20px 0}
-.dark h2{font-size:clamp(34px,5.6vw,62px);letter-spacing:-.033em;line-height:1.06;max-width:900px}
-.dark h2 em{color:#2dd4bf;font-style:normal}
-.dark p{color:#b8b2a4;font-size:19px;max-width:720px;margin-top:22px}
-.dark .flow{display:flex;gap:10px;flex-wrap:wrap;margin-top:36px}
-.dark .flow span{border:1px solid #3a372f;border-radius:999px;padding:10px 18px;font-weight:650}
-.dark .flow span.on{background:#2dd4bf;color:#04211d;border-color:#2dd4bf;animation:glow 2.6s ease-in-out infinite}
-@keyframes glow{50%{box-shadow:0 0 26px rgba(45,212,191,.55)}}
-
-/* numbers + what */
-.sec-title{font-size:clamp(32px,5vw,52px);letter-spacing:-.033em;margin-bottom:36px}
-.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.ncard{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}
-.ncard .num{font-size:52px;font-weight:800;letter-spacing:-.04em}
-.ncard p{color:var(--muted);font-weight:600;margin-top:6px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px;transition:transform .35s,box-shadow .35s}
-.card:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(20,19,16,.09)}
-.card .no{font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--teal)}
-.card h3{font-size:25px;letter-spacing:-.02em;margin:12px 0 10px}
-.card p{color:#4a463c;font-size:16.5px}
-
-/* experience */
-.xp{border-top:1px solid var(--line)}
-.xp .row{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:baseline;padding:26px 6px;border-bottom:1px solid var(--line);transition:background .3s,padding-left .3s}
-.xp .row:hover{background:var(--card);padding-left:18px}
-.xp .idx{color:var(--muted);font-weight:800}
-.xp h3{font-size:24px;letter-spacing:-.02em}
-.xp .org{color:var(--muted);font-weight:600;margin-top:3px}
-.xp .when{font-weight:700;color:var(--muted);white-space:nowrap}
-
-/* about */
-.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:54px;align-items:center}
-.about .photo{border-radius:32px;overflow:hidden;box-shadow:0 34px 70px rgba(20,19,16,.22);transform:rotate(-1.6deg)}
-.about .photo img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:4/5}
-.about h2{font-size:clamp(32px,5vw,54px);letter-spacing:-.033em;line-height:1.08;margin-bottom:22px}
-.about p{font-size:18.5px;color:#3d392f;margin-bottom:16px;max-width:640px}
-.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
-.socials a{border:1.5px solid var(--ink);border-radius:999px;padding:10px 20px;font-weight:700;transition:.3s}
-.socials a:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
-
-/* lab list */
-.lab .row{display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding:24px 6px;border-bottom:1px solid var(--line);transition:padding-left .3s}
-.lab .row:first-child{border-top:1px solid var(--line)}
-.lab .row:hover{padding-left:18px}
-.lab h3{font-size:clamp(20px,3vw,28px);letter-spacing:-.02em}
-.lab .tag{color:var(--muted);font-weight:700;white-space:nowrap}
-
-/* contact */
-.contact{text-align:center;padding:110px 0 90px}
-.contact h2{font-size:clamp(40px,7vw,78px);letter-spacing:-.038em;line-height:1.03}
-.contact h2 em{color:var(--teal);font-style:normal}
-.contact p{color:var(--muted);font-size:19px;margin:24px auto 36px;max-width:600px}
-.mail{display:inline-block;background:var(--ink);color:#fff;font-size:clamp(16px,2.6vw,21px);font-weight:750;padding:18px 34px;border-radius:999px;transition:transform .3s,box-shadow .3s}
-.mail:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 20px 40px rgba(20,19,16,.25)}
-footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--muted);font-weight:600}
-.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-
-/* reveal */
-.rv{opacity:0;transform:translateY(34px);transition:opacity .85s cubic-bezier(.2,.8,.2,1),transform .85s cubic-bezier(.2,.8,.2,1)}
-.rv.in{opacity:1;transform:none}
-@media(max-width:900px){.links{display:none}.numbers{grid-template-columns:repeat(2,1fr)}.grid,.about{grid-template-columns:1fr}.cover{min-height:400px}.xp .row{grid-template-columns:44px 1fr}.xp .when{grid-column:2}}
-@media(max-width:540px){.numbers{grid-template-columns:1fr}.hero{padding-top:128px}.metrics{gap:30px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-
-/* ===== v3 exact graphics layer ===== */
-body{background:
- radial-gradient(700px 420px at 92% 2%,rgba(45,212,191,.20),transparent 62%),
- radial-gradient(620px 420px at 2% 18%,rgba(244,114,182,.14),transparent 62%),
- radial-gradient(760px 520px at 98% 72%,rgba(147,197,253,.16),transparent 62%),
- var(--bg)}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.42;
- background-image:radial-gradient(rgba(20,19,16,.13) 1px,transparent 1.4px);background-size:28px 28px;
- -webkit-mask-image:linear-gradient(90deg,#000,transparent 14%,transparent 86%,#000);mask-image:linear-gradient(90deg,#000,transparent 14%,transparent 86%,#000)}
-main,footer{position:relative;z-index:1}
-.hero{position:relative;min-height:690px}
-.hero-copy{position:relative;z-index:3;max-width:760px}
-.who img{background:linear-gradient(145deg,#99f6e4,#0d9488);object-fit:cover;object-position:50% 18%;padding-top:5px}
-.hero-art{position:absolute;right:-8px;top:112px;width:min(430px,38vw);height:545px;z-index:2;pointer-events:none}
-.portrait-stage{position:absolute;right:22px;top:58px;width:330px;height:430px;border-radius:190px 190px 34px 34px;overflow:hidden;
- background:radial-gradient(circle at 50% 18%,#fef9c3 0 12%,transparent 13%),radial-gradient(420px 320px at 80% 0%,#f9a8d4,transparent 58%),linear-gradient(160deg,#5eead4,#0d9488 48%,#134e4a);
- box-shadow:0 38px 80px rgba(13,148,136,.28);transform:rotate(1.5deg)}
-.portrait-stage:before{content:"";position:absolute;inset:18px;border:1.5px dashed rgba(255,255,255,.55);border-radius:170px 170px 26px 26px}
-.portrait-stage:after{content:"✦  ✦   ✦";position:absolute;top:34px;left:34px;color:#fff;font-size:22px;letter-spacing:18px;opacity:.9}
-.portrait-stage img{position:absolute;left:50%;bottom:-4px;width:118%;max-width:none;transform:translateX(-50%);filter:drop-shadow(0 18px 22px rgba(0,0,0,.28))}
-.orbit{position:absolute;border:1.5px dashed rgba(20,19,16,.28);border-radius:50%;animation:spin 24s linear infinite}
-.orbit.o1{width:430px;height:430px;right:-8px;top:30px}.orbit.o2{width:520px;height:520px;right:-58px;top:-12px;animation-direction:reverse;animation-duration:36s;opacity:.55}
-.orbit i{position:absolute;width:14px;height:14px;border-radius:50%;background:#f59e0b;top:24px;left:74px;box-shadow:0 0 0 7px rgba(245,158,11,.18)}
-.orbit.o2 i{background:#ec4899;top:auto;bottom:42px;left:auto;right:70px;box-shadow:0 0 0 7px rgba(236,72,153,.16)}
-@keyframes spin{to{transform:rotate(360deg)}}
-.bot{position:absolute;left:-18px;top:4px;width:132px;filter:drop-shadow(0 18px 24px rgba(20,19,16,.20));animation:botfloat 4.6s ease-in-out infinite;z-index:5}
-@keyframes botfloat{50%{transform:translateY(-14px) rotate(-3deg)}}
-.bot .eye{animation:blink 3.8s infinite;transform-origin:center}
-@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.12)}}
-.float-card{position:absolute;z-index:6;background:rgba(255,253,248,.94);border:1px solid rgba(20,19,16,.10);border-radius:18px;padding:12px 15px;box-shadow:0 20px 44px rgba(20,19,16,.16);font-weight:750;font-size:14px;line-height:1.25;backdrop-filter:blur(10px)}
-.float-card small{display:block;color:var(--muted);font-weight:650;margin-top:2px}
-.fc-chat{left:-54px;top:168px;transform:rotate(-5deg);animation:floaty 5.2s ease-in-out infinite}
-.fc-book{right:-24px;top:118px;transform:rotate(4deg);animation:floaty 6s .7s ease-in-out infinite}
-.fc-auto{left:-28px;bottom:42px;transform:rotate(3deg);animation:floaty 5.6s 1.1s ease-in-out infinite}
-.fc-live{right:2px;bottom:8px;background:var(--ink);color:#fff;transform:rotate(-3deg);animation:floaty 4.8s .4s ease-in-out infinite}
-.fc-live small{color:#a7f3d0}
-@keyframes floaty{50%{translate:0 -11px}}
-.spark{position:absolute;color:#f59e0b;font-size:28px;animation:spark 2.8s ease-in-out infinite;z-index:5}
-.spark.s1{left:54px;top:132px}.spark.s2{right:18px;top:250px;color:#ec4899;animation-delay:.8s}.spark.s3{left:8px;bottom:118px;color:#2563eb;animation-delay:1.4s}
-@keyframes spark{50%{transform:scale(1.35) rotate(24deg);opacity:.55}}
-.cursor-arrow{position:absolute;right:78px;top:74px;width:34px;transform:rotate(18deg);filter:drop-shadow(0 8px 12px rgba(0,0,0,.22));animation:cursorMove 5s ease-in-out infinite;z-index:7}
-@keyframes cursorMove{50%{transform:translate(-18px,22px) rotate(8deg)}}
-.spin-badge{position:absolute;left:8px;top:292px;width:104px;height:104px;z-index:6;animation:spin 16s linear infinite;filter:drop-shadow(0 14px 24px rgba(20,19,16,.18))}
-.side-rail{position:fixed;top:50%;z-index:1;writing-mode:vertical-rl;letter-spacing:.28em;font-size:11px;font-weight:850;color:rgba(20,19,16,.34);text-transform:uppercase;pointer-events:none}
-.side-rail.left{left:14px;transform:translateY(-50%) rotate(180deg)}.side-rail.right{right:14px;transform:translateY(-50%)}
-.cover .sticker{position:absolute;z-index:6;background:#fff;color:var(--ink);border-radius:999px;padding:9px 14px;font-weight:850;font-size:13px;box-shadow:0 16px 34px rgba(0,0,0,.22)}
-.cover .sticker.a{left:24px;top:24px;transform:rotate(-5deg)}.cover .sticker.b{right:24px;bottom:24px;transform:rotate(4deg)}
-.cover .mini-bot{position:absolute;left:28px;bottom:22px;width:74px;z-index:6;animation:botfloat 5s ease-in-out infinite;filter:drop-shadow(0 14px 20px rgba(0,0,0,.28))}
-.cover .ring-deco{position:absolute;width:230px;height:230px;border:2px dashed rgba(255,255,255,.45);border-radius:50%;right:-70px;top:-80px;animation:spin 28s linear infinite}
-.cover .ring-deco:after{content:"✦";position:absolute;left:24px;bottom:18px;color:#fff;font-size:28px}
-.dark{position:relative;overflow:hidden}
-.dark:before{content:"✦";position:absolute;right:44px;top:28px;font-size:74px;color:rgba(45,212,191,.35);animation:spark 4s ease-in-out infinite}
-.dark:after{content:"";position:absolute;width:340px;height:340px;border:2px dashed rgba(45,212,191,.28);border-radius:50%;right:-120px;bottom:-170px;animation:spin 30s linear infinite}
-.about .photo{position:relative;background:radial-gradient(circle at 50% 16%,#fef9c3 0 10%,transparent 11%),radial-gradient(500px 360px at 85% 0%,#f9a8d4,transparent 56%),linear-gradient(155deg,#5eead4,#0d9488 52%,#134e4a);aspect-ratio:4/5}
-.about .photo:before{content:"✦  ✦   ✦";position:absolute;top:26px;left:28px;color:#fff;letter-spacing:16px;font-size:22px;z-index:2}
-.about .photo:after{content:"FOUNDER & CEO";position:absolute;left:22px;bottom:20px;z-index:3;background:#fff;border-radius:999px;padding:9px 14px;font-size:12px;font-weight:900;letter-spacing:.12em;box-shadow:0 14px 30px rgba(0,0,0,.2)}
-.about .photo img{position:absolute;left:50%;bottom:0;width:112%;height:auto;max-width:none;aspect-ratio:auto;object-fit:contain;transform:translateX(-50%);filter:drop-shadow(0 22px 26px rgba(0,0,0,.28))}
-.contact{position:relative}.contact:before{content:"✦";position:absolute;left:8%;top:70px;color:#f59e0b;font-size:42px;animation:spark 3s infinite}.contact:after{content:"✦";position:absolute;right:8%;bottom:90px;color:#ec4899;font-size:36px;animation:spark 3.4s .8s infinite}
-@media(max-width:1050px){.hero{min-height:0}.hero-art{position:relative;right:auto;top:auto;width:min(520px,100%);height:540px;margin:28px auto 0}.side-rail{display:none}}
-@media(max-width:540px){.hero-art{height:500px}.portrait-stage{width:285px;height:390px;right:50%;transform:translateX(50%) rotate(1.5deg)}.fc-chat{left:0}.fc-book{right:0}.fc-auto{left:0}.bot{left:0;width:108px}.spin-badge{display:none}}
-
-/* ===== v4 interactive bot + backend-ready ===== */
-#progress{transform-origin:left;transform:scaleX(0);width:100%!important;position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#0d9488,#ec4899,#f59e0b);z-index:200}
-.orb{position:fixed;border-radius:50%;filter:blur(70px);opacity:.34;pointer-events:none;z-index:-1;animation:orbFloat 14s ease-in-out infinite alternate}
-.orb-a{width:420px;height:420px;background:#5eead4;top:-140px;right:-100px}.orb-b{width:360px;height:360px;background:#f9a8d4;bottom:-160px;left:-120px;animation-delay:-6s}
-@keyframes orbFloat{to{transform:translate(-70px,90px) scale(1.15)}}
-#cursorGlow{position:fixed;left:0;top:0;will-change:transform;width:360px;height:360px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(13,148,136,.14),transparent 65%);transform:translate(-50%,-50%);left:50%;top:30%}
-#roamBot{position:fixed;bottom:22px;right:22px;z-index:180;width:92px;height:92px;border:0;background:transparent;cursor:pointer;transition:right 1.1s cubic-bezier(.2,.8,.2,1),left 1.1s cubic-bezier(.2,.8,.2,1),transform .35s;filter:drop-shadow(0 18px 28px rgba(20,19,16,.28))}
-#roamBot.left{right:auto;left:22px}#roamBot:hover{transform:translateY(-6px) rotate(-2deg)}
-#roamBot .botBody{animation:botBob 2.6s ease-in-out infinite;transform-origin:center}
-@keyframes botBob{50%{transform:translateY(-9px) rotate(2deg)}}
-#roamBot .pupil{transition:transform .12s}
-#botBubble{position:fixed;bottom:118px;right:28px;z-index:179;max-width:250px;background:#141310;color:#fff;padding:12px 15px;border-radius:18px 18px 4px 18px;font-weight:700;font-size:14px;box-shadow:0 18px 40px rgba(0,0,0,.22);transition:right 1.1s,left 1.1s,opacity .3s,transform .3s}
-#botBubble.left{right:auto;left:28px;border-radius:18px 18px 18px 4px}
-#botBubble.hide{opacity:0;transform:translateY(8px);pointer-events:none}
-#chatPanel{position:fixed;right:22px;bottom:22px;z-index:190;width:min(390px,calc(100vw - 28px));height:min(620px,calc(100vh - 36px));background:#fffdf8;border:1px solid #e2ddd2;border-radius:28px;box-shadow:0 34px 90px rgba(20,19,16,.32);display:flex;flex-direction:column;overflow:hidden;opacity:0;transform:translateY(24px) scale(.97);pointer-events:none;transition:.35s cubic-bezier(.2,.8,.2,1)}
-#chatPanel.open{opacity:1;transform:none;pointer-events:auto}
-.chatHead{background:linear-gradient(135deg,#0f766e,#134e4a);color:#fff;padding:18px;display:flex;gap:12px;align-items:center}
-.chatHead .avatar{width:48px;height:48px;background:#ccfbf1;border-radius:16px;display:grid;place-items:center;font-size:26px}
-.chatHead b{display:block;font-size:17px}.chatHead small{opacity:.85}.chatHead button{margin-left:auto;background:rgba(255,255,255,.16);color:#fff;border:0;width:36px;height:36px;border-radius:50%;font-size:20px;cursor:pointer}
-#chatMsgs{flex:1;overflow:auto;padding:18px;background:radial-gradient(circle at 15% 0,#ccfbf1 0,transparent 35%),#f8f5ee;display:flex;flex-direction:column;gap:10px}
-.msg{max-width:86%;padding:11px 14px;border-radius:18px;line-height:1.45;font-size:14.5px;white-space:pre-wrap}
-.msg.bot{background:#fff;border:1px solid #e7e1d4;border-bottom-left-radius:5px;align-self:flex-start}
-.msg.me{background:#141310;color:#fff;border-bottom-right-radius:5px;align-self:flex-end}
-.msg.typing{color:#6d675c}.msg.typing i{display:inline-block;width:7px;height:7px;background:#0d9488;border-radius:50%;margin-right:4px;animation:blinkDot 1s infinite}.msg.typing i:nth-child(2){animation-delay:.15s}.msg.typing i:nth-child(3){animation-delay:.3s}
-@keyframes blinkDot{50%{opacity:.25;transform:translateY(-3px)}}
-.chipsRow{display:flex;gap:8px;flex-wrap:wrap;padding:10px 14px;background:#fffdf8;border-top:1px solid #eee7da}
-.chipsRow button{border:1px solid #99f6e4;background:#f0fdfa;color:#0f766e;border-radius:999px;padding:7px 11px;font-weight:750;cursor:pointer}
-.chatForm{display:flex;gap:9px;padding:12px;background:#fffdf8;border-top:1px solid #eee7da}
-.chatForm input{flex:1;border:1px solid #ddd5c6;border-radius:999px;padding:12px 15px;font:inherit;min-width:0}
-.chatForm button{background:#0d9488;color:#fff;border:0;border-radius:999px;padding:0 18px;font-weight:850;cursor:pointer}
-.leadWrap{max-width:760px;margin:34px auto 0;text-align:left;background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.65);backdrop-filter:blur(14px);border-radius:28px;padding:26px;box-shadow:0 28px 70px rgba(0,0,0,.18)}
-.leadWrap h3{font-size:26px;letter-spacing:-.02em}.leadWrap p{margin:6px 0 18px!important;font-size:15px!important}
-.leadGrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.leadGrid .full{grid-column:1/-1}
-.leadGrid input,.leadGrid select,.leadGrid textarea{width:100%;border:1px solid #ddd5c6;border-radius:15px;padding:13px 14px;font:inherit;background:#fff}
-.leadGrid textarea{min-height:96px;resize:vertical}
-.leadBtn{margin-top:14px;width:100%;border:0;background:#141310;color:#fff;border-radius:999px;padding:15px;font-weight:850;font-size:16px;cursor:pointer}
-#leadStatus{margin-top:12px;font-weight:750;color:#0f766e;min-height:24px}
-#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,80px);z-index:220;background:#141310;color:#fff;padding:13px 18px;border-radius:999px;font-weight:800;box-shadow:0 20px 50px rgba(0,0,0,.28);transition:.4s}#toast.show{transform:translate(-50%,0)}
-@media(max-width:640px){#roamBot{width:76px;height:76px;bottom:14px;right:14px}#roamBot.left{left:14px}#botBubble{bottom:96px;right:18px;max-width:210px}#botBubble.left{left:18px}.leadGrid{grid-template-columns:1fr}#chatPanel{right:14px;bottom:14px}}
-@media(prefers-reduced-motion:reduce){.orb,#roamBot .botBody{animation:none}#roamBot,#botBubble{transition:none}}
-
-/* ===== v5 exact-cover: full popup, cases, proof, writing, FAQ ===== */
-*,*:before,*:after{box-sizing:border-box}
-html{scrollbar-gutter:stable} body.lock{overflow:hidden}
-.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.hero-meta span,.hero-meta a{border:1px solid var(--line);background:rgba(255,255,255,.72);border-radius:999px;padding:9px 13px;font-size:13px;font-weight:800}.hero-meta a{background:#141310;color:#fff}
-.case-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.case-btn{border:0;background:#141310;color:#fff;border-radius:999px;padding:13px 19px;font:inherit;font-weight:850;cursor:pointer}.case-btn.alt{background:#fff;color:#141310;border:1px solid var(--line)}
-.proof-grid,.write-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.proof-card,.write-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 18px 45px rgba(20,19,16,.07)}.proof-card h3,.write-card h3{font-size:22px;line-height:1.2;margin:10px 0}.proof-card p,.write-card p{color:#555044}.proof-card a,.write-card button{font-weight:900;color:#0f766e;background:none;border:0;padding:0;font:inherit;cursor:pointer}.tagline{font-size:12px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#0f766e}
-.faq details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin-bottom:10px}.faq summary{font-weight:900;cursor:pointer}.faq p{color:#555044;margin-top:10px}
-.site-footer{border-top:1px solid var(--line);padding:34px 0 110px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#6d675c;font-weight:700}.site-footer a{margin-right:16px}
-#chatBackdrop{position:fixed;inset:0;background:rgba(20,19,16,.28);backdrop-filter:blur(3px);z-index:189;opacity:0;pointer-events:none;transition:.3s}#chatBackdrop.open{opacity:1;pointer-events:auto}
-#chatPanel{inset:auto 14px 14px auto;width:min(410px,calc(100vw - 28px));height:min(640px,calc(100dvh - 28px));max-height:calc(100dvh - 28px);visibility:hidden;transform:translateY(18px) scale(.98);transform-origin:bottom right}
-#chatPanel.left{inset:auto auto 14px 14px;transform-origin:bottom left}
-#chatPanel.open{visibility:visible;transform:none}
-.chatHead,.chipsRow,.chatForm{flex:0 0 auto}#chatMsgs{min-height:0;overscroll-behavior:contain}.msg{overflow-wrap:anywhere}
-#botBubble{width:max-content;max-width:min(280px,calc(100vw - 32px));overflow-wrap:anywhere}
-#detailModal{position:fixed;inset:0;z-index:210;display:grid;place-items:center;padding:14px;visibility:hidden;opacity:0;transition:.3s}#detailModal.open{visibility:visible;opacity:1}
-#detailModal .shade{position:absolute;inset:0;background:rgba(20,19,16,.55);backdrop-filter:blur(5px)}
-#detailCard{position:relative;width:min(860px,100%);max-height:calc(100dvh - 28px);overflow:auto;background:#fffdf8;border-radius:30px;padding:clamp(24px,5vw,52px);box-shadow:0 40px 110px rgba(0,0,0,.35);transform:translateY(18px) scale(.98);transition:.3s}#detailModal.open #detailCard{transform:none}
-#detailClose{position:sticky;float:right;top:0;width:42px;height:42px;border:0;border-radius:50%;background:#141310;color:#fff;font-size:22px;cursor:pointer;z-index:2}
-#detailCard .kicker{font-size:12px;font-weight:950;letter-spacing:.14em;text-transform:uppercase;color:#0f766e}#detailCard h2{font-size:clamp(34px,6vw,62px);line-height:1.02;letter-spacing:-.04em;margin:12px 50px 18px 0}#detailCard p{font-size:18px;color:#454037;margin-bottom:16px}.detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}.detail-grid div{background:#f3efe4;border-radius:18px;padding:17px}.detail-grid b{display:block;margin-bottom:6px}.detail-link{display:inline-block;background:#0d9488;color:#fff;border-radius:999px;padding:13px 19px;font-weight:900}
-@media(max-width:800px){.proof-grid,.write-grid,.detail-grid{grid-template-columns:1fr}}
-@media(max-width:640px){#chatPanel,#chatPanel.left{inset:8px;width:auto;height:auto;max-height:none;border-radius:24px}#botBubble{max-width:calc(100vw - 110px)}}
-
-/* ===== v6 bot message half-fix (screenshot 28 Dec) =====
-   The greeting message was overlapping the header in a narrow column.
-   Wajah: overflow-wrap:anywhere + flex shrink-to-fit se message ki width
-   it collapsed, and the speech bubble showed half-hidden behind the panel.
-   Fix: message ko explicit full width, normal word wrapping, panel ke
-   clipped flow inside, and the bubble/bot fully hide when chat opens. */
-#chatPanel{transition:opacity .3s ease,transform .3s ease,visibility .3s;overflow:hidden;isolation:isolate}
-#chatMsgs{position:relative;width:100%;flex:1 1 auto;min-height:0;display:flex;flex-direction:column;align-items:flex-start;overflow-y:auto;overflow-x:hidden}
-#chatMsgs .msg{position:static;display:block;flex:0 0 auto;box-sizing:border-box;white-space:pre-wrap;word-break:normal;overflow-wrap:break-word;line-height:1.5}
-#chatMsgs .msg.bot{align-self:flex-start;width:min(88%,350px);max-width:min(88%,350px)}
-#chatMsgs .msg.me{align-self:flex-end;width:fit-content;max-width:min(88%,350px)}
-#chatMsgs .msg.typing{width:auto}
-body.lock #botBubble,body.lock #roamBot{opacity:0!important;visibility:hidden!important;pointer-events:none!important}
-#botBubble{width:min(280px,calc(100vw - 44px));max-width:min(280px,calc(100vw - 44px));white-space:normal;word-break:normal;overflow-wrap:break-word;line-height:1.45}
-@media(max-width:640px){#botBubble{width:min(240px,calc(100vw - 110px));max-width:min(240px,calc(100vw - 110px))}#chatMsgs .msg.bot{width:min(92%,350px);max-width:min(92%,350px)}}
-
-/* smooth performance pass 1 Jan 2027: same design, lighter rendering */
-.nav{background:rgba(255,253,248,.96);backdrop-filter:none;-webkit-backdrop-filter:none}
-.leadWrap{background:rgba(255,255,255,.94);backdrop-filter:none;-webkit-backdrop-filter:none}
-#chatBackdrop{backdrop-filter:none;-webkit-backdrop-filter:none}
-#detailModal .shade{backdrop-filter:none;-webkit-backdrop-filter:none}
-.orb{filter:none;opacity:.16;animation:none;background:radial-gradient(circle,rgba(13,148,136,.55),transparent 70%)}
-.vision .scan{animation:scanLite 3.4s ease-in-out infinite;top:0}
-@keyframes scanLite{0%,100%{transform:translateY(-90px)}50%{transform:translateY(420px)}}
-section{content-visibility:auto;contain-intrinsic-size:auto 700px}
-.hero{content-visibility:visible}
-.marquee .track{will-change:transform}
-body.paused *{animation-play-state:paused!important}
-@media(max-width:760px){
- .orbit,.spark,.cursor-arrow,.spin-badge,.cover .ring-deco,.dark:after{animation:none}
- .browser,.phone,.bot,.float-card,.cover .mini-bot{animation-duration:9s}
- .card,.browser,.phone,.vision{box-shadow:0 18px 40px rgba(20,19,16,.16)}
-}
-@media(prefers-reduced-motion:reduce){.orb{display:none}}@media(pointer:coarse){#cursorGlow{display:none}}
-</style>
+<link rel="preload" as="image" href="haseeb-photo.webp" fetchpriority="high">
+<style>:root{--bg:#f4f1ea;--ink:#141310;--muted:#6d675c;--line:#e2ddd2;--card:#fffdf8;--teal:#0d9488;--blue:#2563eb;--red:#c81e3a;--plum:#5b21b6;--amber:#d97706;--radius:28px}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:0 auto;padding:0 24px}::selection{background:var(--teal);color:#fff}header{position:fixed;top:14px;left:0;right:0;z-index:50}.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;background:rgba(255,253,248,.82);border:1px solid var(--line);border-radius:999px;padding:9px 10px 9px 18px;box-shadow:0 12px 34px rgba(20,19,16,.08)}.logo{font-weight:800;letter-spacing:-.02em;font-size:18px}.logo span{color:var(--teal)}.links{display:flex;gap:24px;color:var(--muted);font-size:15px;font-weight:550}.links a:hover{color:var(--ink)}.pill{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-weight:650;font-size:15px;transition:transform .25s}.pill:hover{transform:translateY(-2px)}.hero{padding:158px 0 40px}.who{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.who img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 8px 22px rgba(20,19,16,.18)}.who .name{font-weight:800;font-size:19px;letter-spacing:-.01em}.avail{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-weight:600;font-size:15px}.dot{width:9px;height:9px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 0 rgba(22,163,74,.5);animation:pulse 2s infinite}@keyframes pulse{50%{transform:scale(1.25);opacity:.75}}}h1{font-size:clamp(42px,7.2vw,84px);line-height:1.02;letter-spacing:-.035em;font-weight:800;margin:34px 0 26px;max-width:1000px}h1 .rot{color:var(--teal);display:inline-block;min-width:5.2ch;transition:opacity .35s,transform .35s}h1 .rot.out{opacity:0;transform:translateY(14px)}.lead{font-size:clamp(18px,2.3vw,22px);color:#3d392f;max-width:760px}.lead b{color:var(--ink)}.see{display:inline-flex;gap:10px;align-items:center;margin-top:30px;font-weight:700;font-size:17px;border-bottom:2px solid var(--ink);padding-bottom:3px}.see .arr{display:inline-block;animation:bob 1.8s ease-in-out infinite}@keyframes bob{50%{transform:translateY(5px)}}.marquee{margin:64px 0 8px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;overflow:hidden;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}.marquee .track{display:inline-block;animation:scroll 26s linear infinite;font-weight:750;font-size:18px;letter-spacing:-.01em;color:#8a8375}.marquee .track b{color:var(--ink)}.marquee span{margin:0 18px}@keyframes scroll{to{transform:translateX(-50%)}}section{padding:64px 0}.case{margin-bottom:84px}.cover{position:relative;border-radius:var(--radius);overflow:hidden;min-height:480px;display:grid;place-items:center;padding:48px 24px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}.case:hover .cover{transform:scale(.992)}.cover .view{position:absolute;top:22px;right:22px;background:rgba(255,255,255,.92);color:var(--ink);font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px;opacity:0;transform:translateY(-6px);transition:.35s;z-index:5}.case:hover .view{opacity:1;transform:none}.cover-red{background:radial-gradient(900px 520px at 20% 0%,#fb7185,transparent 55%),radial-gradient(800px 600px at 90% 110%,#7f1d2d,transparent 60%),linear-gradient(140deg,#e11d48,#881337)}.cover-plum{background:radial-gradient(900px 520px at 85% 0%,#c084fc,transparent 55%),radial-gradient(800px 600px at 0% 110%,#2e1065,transparent 60%),linear-gradient(140deg,#7c3aed,#3b0764)}.cover-teal{background:radial-gradient(900px 520px at 15% 0%,#5eead4,transparent 55%),radial-gradient(800px 600px at 95% 110%,#042f2e,transparent 60%),linear-gradient(140deg,#0d9488,#134e4a)}.bigletter{position:absolute;font-size:clamp(280px,42vw,520px);font-weight:900;color:rgba(255,255,255,.14);letter-spacing:-.05em;line-height:1;user-select:none}.browser{position:relative;width:min(680px,92%);background:#fff;border-radius:18px;box-shadow:0 24px 48px rgba(0,0,0,.35);overflow:hidden;animation:float 7s ease-in-out infinite}@keyframes float{50%{transform:translateY(-12px)}}.browser .bar{display:flex;gap:7px;align-items:center;padding:13px 16px;border-bottom:1px solid #eee;background:#fafafa}.browser .bar i{width:11px;height:11px;border-radius:50%;background:#e5e7eb;display:block}.browser .bar i:first-child{background:#f87171}.browser .bar i:nth-child(2){background:#fbbf24}.browser .bar i:nth-child(3){background:#34d399}.browser .url{margin-left:10px;background:#f1f5f9;border-radius:8px;padding:4px 12px;font-size:13px;color:#64748b;font-weight:600}.screen{padding:30px 32px 36px;min-height:270px;position:relative}.slide{position:absolute;inset:30px 32px;opacity:0;transform:translateY(16px);transition:.7s cubic-bezier(.2,.8,.2,1);pointer-events:none}.slide.on{opacity:1;transform:none;position:relative;inset:auto}.slide .k{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}.slide h4{font-size:30px;letter-spacing:-.025em;line-height:1.12;margin:10px 0}.slide p{color:#64748b;font-size:16px;max-width:460px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.chips span{background:#f0fdfa;border:1px solid #99f6e4;color:#0f766e;font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px}.dots{position:absolute;bottom:18px;left:32px;display:flex;gap:7px}.dots i{width:8px;height:8px;border-radius:50%;background:#e2e8f0;display:block;transition:.3s}.dots i.on{background:var(--teal);width:24px;border-radius:99px}.phone{position:relative;width:270px;background:#171321;border-radius:42px;padding:14px;box-shadow:0 24px 48px rgba(0,0,0,.45);animation:float 8s ease-in-out infinite;transform:rotate(-3deg)}.phone .scr{background:linear-gradient(180deg,#241b3a,#171321);border-radius:32px;padding:28px 22px;color:#fff;min-height:440px}.phone .k{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#c4b5fd}.phone h4{font-size:25px;letter-spacing:-.02em;line-height:1.15;margin:12px 0 8px}.phone p{color:#cbd5e1;font-size:14px}.wave{display:flex;align-items:center;gap:4px;height:74px;margin:28px 0}.wave i{flex:1;background:linear-gradient(180deg,#c084fc,#7c3aed);border-radius:99px;animation:wave 1.15s ease-in-out infinite}@keyframes wave{50%{transform:scaleY(.35)}}.score{display:flex;justify-content:space-between;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px 16px;margin-top:12px;font-size:14px}.score b{font-size:19px}.vision{position:relative;width:min(640px,94%);background:#06231f;border:1px solid rgba(94,234,212,.35);border-radius:20px;box-shadow:0 24px 48px rgba(0,0,0,.4);padding:26px;color:#ccfbf1;overflow:hidden;animation:float 7.5s ease-in-out infinite}.vision .scan{position:absolute;left:0;right:0;height:90px;background:linear-gradient(180deg,transparent,rgba(45,212,191,.22),transparent);animation:scan 3.4s ease-in-out infinite}}.face{width:150px;height:150px;margin:14px auto;border:2px dashed rgba(94,234,212,.7);border-radius:24px;position:relative}.face:before,.face:after{content:"";position:absolute;width:16px;height:16px;border-radius:50%;background:#2dd4bf;top:52px;box-shadow:0 0 18px #2dd4bf}.face:before{left:36px}.face:after{right:36px}.face .mouth{position:absolute;left:50%;bottom:34px;width:52px;height:24px;border-bottom:4px solid #5eead4;border-radius:50%;transform:translateX(-50%)}.vtags{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.vtags span{border:1px solid rgba(94,234,212,.5);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700}.case h2{font-size:clamp(28px,4.4vw,44px);letter-spacing:-.03em;line-height:1.12;margin:34px 0 14px;max-width:920px}.case .desc{font-size:19px;color:#3d392f;max-width:760px}.metrics{display:flex;gap:56px;flex-wrap:wrap;margin-top:28px}.metric .num{font-size:44px;font-weight:800;letter-spacing:-.03em}.metric .lab{color:var(--muted);font-weight:600;max-width:190px}.dark{background:var(--ink);color:#f5f1e8;border-radius:36px;padding:clamp(40px,7vw,84px);margin:20px 0}.dark h2{font-size:clamp(34px,5.6vw,62px);letter-spacing:-.033em;line-height:1.06;max-width:900px}.dark h2 em{color:#2dd4bf;font-style:normal}.dark p{color:#b8b2a4;font-size:19px;max-width:720px;margin-top:22px}.dark .flow{display:flex;gap:10px;flex-wrap:wrap;margin-top:36px}.dark .flow span{border:1px solid #3a372f;border-radius:999px;padding:10px 18px;font-weight:650}.dark .flow span.on{background:#2dd4bf;color:#04211d;border-color:#2dd4bf;animation:glow 2.6s ease-in-out infinite}@keyframes glow{50%{opacity:.65}}}.sec-title{font-size:clamp(32px,5vw,52px);letter-spacing:-.033em;margin-bottom:36px}.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.ncard{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}.ncard .num{font-size:52px;font-weight:800;letter-spacing:-.04em}.ncard p{color:var(--muted);font-weight:600;margin-top:6px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px;transition:transform .35s,box-shadow .35s}.card:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(20,19,16,.09)}.card .no{font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--teal)}.card h3{font-size:25px;letter-spacing:-.02em;margin:12px 0 10px}.card p{color:#4a463c;font-size:16.5px}.xp{border-top:1px solid var(--line)}.xp .row{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:baseline;padding:26px 6px;border-bottom:1px solid var(--line);transition:background .3s,padding-left .3s}.xp .row:hover{background:var(--card);padding-left:18px}.xp .idx{color:var(--muted);font-weight:800}.xp h3{font-size:24px;letter-spacing:-.02em}.xp .org{color:var(--muted);font-weight:600;margin-top:3px}.xp .when{font-weight:700;color:var(--muted);white-space:nowrap}.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:54px;align-items:center}.about .photo{border-radius:32px;overflow:hidden;box-shadow:0 20px 42px rgba(20,19,16,.22);transform:rotate(-1.6deg)}.about .photo img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:4/5}.about h2{font-size:clamp(32px,5vw,54px);letter-spacing:-.033em;line-height:1.08;margin-bottom:22px}.about p{font-size:18.5px;color:#3d392f;margin-bottom:16px;max-width:640px}.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}.socials a{border:1.5px solid var(--ink);border-radius:999px;padding:10px 20px;font-weight:700;transition:.3s}.socials a:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}.lab .row{display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding:24px 6px;border-bottom:1px solid var(--line);transition:padding-left .3s}.lab .row:first-child{border-top:1px solid var(--line)}.lab .row:hover{padding-left:18px}.lab h3{font-size:clamp(20px,3vw,28px);letter-spacing:-.02em}.lab .tag{color:var(--muted);font-weight:700;white-space:nowrap}.contact{text-align:center;padding:110px 0 90px}.contact h2{font-size:clamp(40px,7vw,78px);letter-spacing:-.038em;line-height:1.03}.contact h2 em{color:var(--teal);font-style:normal}.contact p{color:var(--muted);font-size:19px;margin:24px auto 36px;max-width:600px}.mail{display:inline-block;background:var(--ink);color:#fff;font-size:clamp(16px,2.6vw,21px);font-weight:750;padding:18px 34px;border-radius:999px;transition:transform .3s,box-shadow .3s}.mail:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 20px 40px rgba(20,19,16,.25)}footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--muted);font-weight:600}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.rv{opacity:1;transform:none}.rv.in{opacity:1;transform:none}@media(max-width:900px){.links{display:none}.numbers{grid-template-columns:repeat(2,1fr)}.grid,.about{grid-template-columns:1fr}.cover{min-height:400px}.xp .row{grid-template-columns:44px 1fr}.xp .when{grid-column:2}}@media(max-width:540px){.numbers{grid-template-columns:1fr}.hero{padding-top:128px}.metrics{gap:30px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}body{background:radial-gradient(700px 420px at 92% 2%,rgba(45,212,191,.20),transparent 62%),radial-gradient(620px 420px at 2% 18%,rgba(244,114,182,.14),transparent 62%),radial-gradient(760px 520px at 98% 72%,rgba(147,197,253,.16),transparent 62%),var(--bg)}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.42;background-image:radial-gradient(rgba(20,19,16,.13) 1px,transparent 1.4px);background-size:28px 28px;-webkit-mask-image:linear-gradient(90deg,#000,transparent 14%,transparent 86%,#000);mask-image:linear-gradient(90deg,#000,transparent 14%,transparent 86%,#000)}main,footer{position:relative;z-index:1}.hero{position:relative;min-height:690px}.hero-copy{position:relative;z-index:3;max-width:760px}.who img{background:linear-gradient(145deg,#99f6e4,#0d9488);object-fit:cover;object-position:50% 18%;padding-top:5px}.hero-art{position:absolute;right:-8px;top:112px;width:min(430px,38vw);height:545px;z-index:2;pointer-events:none}.portrait-stage{position:absolute;right:22px;top:58px;width:330px;height:430px;border-radius:190px 190px 34px 34px;overflow:hidden;background:radial-gradient(circle at 50% 18%,#fef9c3 0 12%,transparent 13%),radial-gradient(420px 320px at 80% 0%,#f9a8d4,transparent 58%),linear-gradient(160deg,#5eead4,#0d9488 48%,#134e4a);box-shadow:0 22px 46px rgba(13,148,136,.28);transform:rotate(1.5deg)}.portrait-stage:before{content:"";position:absolute;inset:18px;border:1.5px dashed rgba(255,255,255,.55);border-radius:170px 170px 26px 26px}.portrait-stage:after{content:"✦ ✦ ✦";position:absolute;top:34px;left:34px;color:#fff;font-size:22px;letter-spacing:18px;opacity:.9}.portrait-stage img{position:absolute;left:50%;bottom:-4px;width:118%;max-width:none;transform:translateX(-50%);filter:drop-shadow(0 18px 22px rgba(0,0,0,.28))}.orbit{position:absolute;border:1.5px dashed rgba(20,19,16,.28);border-radius:50%;animation:spin 24s linear infinite}.orbit.o1{width:430px;height:430px;right:-8px;top:30px}.orbit.o2{width:520px;height:520px;right:-58px;top:-12px;animation-direction:reverse;animation-duration:36s;opacity:.55}.orbit i{position:absolute;width:14px;height:14px;border-radius:50%;background:#f59e0b;top:24px;left:74px;box-shadow:0 0 0 7px rgba(245,158,11,.18)}.orbit.o2 i{background:#ec4899;top:auto;bottom:42px;left:auto;right:70px;box-shadow:0 0 0 7px rgba(236,72,153,.16)}@keyframes spin{to{transform:rotate(360deg)}}.bot{position:absolute;left:-18px;top:4px;width:132px;filter:drop-shadow(0 18px 24px rgba(20,19,16,.20));animation:botfloat 4.6s ease-in-out infinite;z-index:5}@keyframes botfloat{50%{transform:translateY(-14px) rotate(-3deg)}}.bot .eye{animation:blink 3.8s infinite;transform-origin:center}@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.12)}}.float-card{position:absolute;z-index:6;background:rgba(255,253,248,.94);border:1px solid rgba(20,19,16,.10);border-radius:18px;padding:12px 15px;box-shadow:0 14px 30px rgba(20,19,16,.16);font-weight:750;font-size:14px;line-height:1.25}.float-card small{display:block;color:var(--muted);font-weight:650;margin-top:2px}.fc-chat{left:-54px;top:168px;transform:rotate(-5deg);animation:floaty 5.2s ease-in-out infinite}.fc-book{right:-24px;top:118px;transform:rotate(4deg);animation:floaty 6s .7s ease-in-out infinite}.fc-auto{left:-28px;bottom:42px;transform:rotate(3deg);animation:floaty 5.6s 1.1s ease-in-out infinite}.fc-live{right:2px;bottom:8px;background:var(--ink);color:#fff;transform:rotate(-3deg);animation:floaty 4.8s .4s ease-in-out infinite}.fc-live small{color:#a7f3d0}@keyframes floaty{50%{translate:0 -11px}}.spark{position:absolute;color:#f59e0b;font-size:28px;animation:spark 2.8s ease-in-out infinite;z-index:5}.spark.s1{left:54px;top:132px}.spark.s2{right:18px;top:250px;color:#ec4899;animation-delay:.8s}.spark.s3{left:8px;bottom:118px;color:#2563eb;animation-delay:1.4s}@keyframes spark{50%{transform:scale(1.35) rotate(24deg);opacity:.55}}.cursor-arrow{position:absolute;right:78px;top:74px;width:34px;transform:rotate(18deg);filter:drop-shadow(0 8px 12px rgba(0,0,0,.22));animation:cursorMove 5s ease-in-out infinite;z-index:7}@keyframes cursorMove{50%{transform:translate(-18px,22px) rotate(8deg)}}.spin-badge{position:absolute;left:8px;top:292px;width:104px;height:104px;z-index:6;animation:spin 16s linear infinite;filter:drop-shadow(0 14px 24px rgba(20,19,16,.18))}.side-rail{position:fixed;top:50%;z-index:1;writing-mode:vertical-rl;letter-spacing:.28em;font-size:11px;font-weight:850;color:rgba(20,19,16,.34);text-transform:uppercase;pointer-events:none}.side-rail.left{left:14px;transform:translateY(-50%) rotate(180deg)}.side-rail.right{right:14px;transform:translateY(-50%)}.cover .sticker{position:absolute;z-index:6;background:#fff;color:var(--ink);border-radius:999px;padding:9px 14px;font-weight:850;font-size:13px;box-shadow:0 16px 34px rgba(0,0,0,.22)}.cover .sticker.a{left:24px;top:24px;transform:rotate(-5deg)}.cover .sticker.b{right:24px;bottom:24px;transform:rotate(4deg)}.cover .mini-bot{position:absolute;left:28px;bottom:22px;width:74px;z-index:6;animation:botfloat 5s ease-in-out infinite;filter:drop-shadow(0 14px 20px rgba(0,0,0,.28))}.cover .ring-deco{position:absolute;width:230px;height:230px;border:2px dashed rgba(255,255,255,.45);border-radius:50%;right:-70px;top:-80px;animation:spin 28s linear infinite}.cover .ring-deco:after{content:"✦";position:absolute;left:24px;bottom:18px;color:#fff;font-size:28px}.dark{position:relative;overflow:hidden}.dark:before{content:"✦";position:absolute;right:44px;top:28px;font-size:74px;color:rgba(45,212,191,.35);animation:spark 4s ease-in-out infinite}.dark:after{content:"";position:absolute;width:340px;height:340px;border:2px dashed rgba(45,212,191,.28);border-radius:50%;right:-120px;bottom:-170px;animation:spin 30s linear infinite}.about .photo{position:relative;background:radial-gradient(circle at 50% 16%,#fef9c3 0 10%,transparent 11%),radial-gradient(500px 360px at 85% 0%,#f9a8d4,transparent 56%),linear-gradient(155deg,#5eead4,#0d9488 52%,#134e4a);aspect-ratio:4/5}.about .photo:before{content:"✦ ✦ ✦";position:absolute;top:26px;left:28px;color:#fff;letter-spacing:16px;font-size:22px;z-index:2}.about .photo:after{content:"FOUNDER & CEO";position:absolute;left:22px;bottom:20px;z-index:3;background:#fff;border-radius:999px;padding:9px 14px;font-size:12px;font-weight:900;letter-spacing:.12em;box-shadow:0 14px 30px rgba(0,0,0,.2)}.about .photo img{position:absolute;left:50%;bottom:0;width:112%;height:auto;max-width:none;aspect-ratio:auto;object-fit:contain;transform:translateX(-50%);filter:drop-shadow(0 22px 26px rgba(0,0,0,.28))}.contact{position:relative}.contact:before{content:"✦";position:absolute;left:8%;top:70px;color:#f59e0b;font-size:42px;animation:spark 3s infinite}.contact:after{content:"✦";position:absolute;right:8%;bottom:90px;color:#ec4899;font-size:36px;animation:spark 3.4s .8s infinite}@media(max-width:1050px){.hero{min-height:0}.hero-art{position:relative;right:auto;top:auto;width:min(520px,100%);height:540px;margin:28px auto 0}.side-rail{display:none}}@media(max-width:540px){.hero-art{height:500px}.portrait-stage{width:285px;height:390px;right:50%;transform:translateX(50%) rotate(1.5deg)}.fc-chat{left:0}.fc-book{right:0}.fc-auto{left:0}.bot{left:0;width:108px}.spin-badge{display:none}}#progress{transform-origin:left;transform:scaleX(0);width:100%!important;position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#0d9488,#ec4899,#f59e0b);z-index:200}.orb{position:fixed;border-radius:50%;filter:blur(70px);opacity:.34;pointer-events:none;z-index:-1;animation:orbFloat 14s ease-in-out infinite alternate}.orb-a{width:420px;height:420px;background:#5eead4;top:-140px;right:-100px}.orb-b{width:360px;height:360px;background:#f9a8d4;bottom:-160px;left:-120px;animation-delay:-6s}}#cursorGlow{position:fixed;left:0;top:0;will-change:transform;width:360px;height:360px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(13,148,136,.14),transparent 65%);transform:translate(-50%,-50%);left:50%;top:30%}#roamBot{position:fixed;bottom:22px;right:22px;z-index:180;width:92px;height:92px;border:0;background:transparent;cursor:pointer;transition:right 1.1s cubic-bezier(.2,.8,.2,1),left 1.1s cubic-bezier(.2,.8,.2,1),transform .35s;filter:drop-shadow(0 18px 28px rgba(20,19,16,.28))}#roamBot.left{right:auto;left:22px}#roamBot:hover{transform:translateY(-6px) rotate(-2deg)}#roamBot .botBody{animation:botBob 2.6s ease-in-out infinite;transform-origin:center}@keyframes botBob{50%{transform:translateY(-9px) rotate(2deg)}}#roamBot .pupil{transition:transform .12s}#botBubble{position:fixed;bottom:118px;right:28px;z-index:179;max-width:250px;background:#141310;color:#fff;padding:12px 15px;border-radius:18px 18px 4px 18px;font-weight:700;font-size:14px;box-shadow:0 18px 40px rgba(0,0,0,.22);transition:right 1.1s,left 1.1s,opacity .3s,transform .3s}#botBubble.left{right:auto;left:28px;border-radius:18px 18px 18px 4px}#botBubble.hide{opacity:0;transform:translateY(8px);pointer-events:none}#chatPanel{position:fixed;right:22px;bottom:22px;z-index:190;width:min(390px,calc(100vw - 28px));height:min(620px,calc(100vh - 36px));background:#fffdf8;border:1px solid #e2ddd2;border-radius:28px;box-shadow:0 20px 48px rgba(20,19,16,.32);display:flex;flex-direction:column;overflow:hidden;opacity:0;transform:translateY(24px) scale(.97);pointer-events:none;transition:.35s cubic-bezier(.2,.8,.2,1)}#chatPanel.open{opacity:1;transform:none;pointer-events:auto}.chatHead{background:linear-gradient(135deg,#0f766e,#134e4a);color:#fff;padding:18px;display:flex;gap:12px;align-items:center}.chatHead .avatar{width:48px;height:48px;background:#ccfbf1;border-radius:16px;display:grid;place-items:center;font-size:26px}.chatHead b{display:block;font-size:17px}.chatHead small{opacity:.85}.chatHead button{margin-left:auto;background:rgba(255,255,255,.16);color:#fff;border:0;width:36px;height:36px;border-radius:50%;font-size:20px;cursor:pointer}#chatMsgs{flex:1;overflow:auto;padding:18px;background:radial-gradient(circle at 15% 0,#ccfbf1 0,transparent 35%),#f8f5ee;display:flex;flex-direction:column;gap:10px}.msg{max-width:86%;padding:11px 14px;border-radius:18px;line-height:1.45;font-size:14.5px;white-space:pre-wrap}.msg.bot{background:#fff;border:1px solid #e7e1d4;border-bottom-left-radius:5px;align-self:flex-start}.msg.me{background:#141310;color:#fff;border-bottom-right-radius:5px;align-self:flex-end}.msg.typing{color:#6d675c}.msg.typing i{display:inline-block;width:7px;height:7px;background:#0d9488;border-radius:50%;margin-right:4px;animation:blinkDot 1s infinite}.msg.typing i:nth-child(2){animation-delay:.15s}.msg.typing i:nth-child(3){animation-delay:.3s}@keyframes blinkDot{50%{opacity:.25;transform:translateY(-3px)}}.chipsRow{display:flex;gap:8px;flex-wrap:wrap;padding:10px 14px;background:#fffdf8;border-top:1px solid #eee7da}.chipsRow button{border:1px solid #99f6e4;background:#f0fdfa;color:#0f766e;border-radius:999px;padding:7px 11px;font-weight:750;cursor:pointer}.chatForm{display:flex;gap:9px;padding:12px;background:#fffdf8;border-top:1px solid #eee7da}.chatForm input{flex:1;border:1px solid #ddd5c6;border-radius:999px;padding:12px 15px;font:inherit;min-width:0}.chatForm button{background:#0d9488;color:#fff;border:0;border-radius:999px;padding:0 18px;font-weight:850;cursor:pointer}.leadWrap{max-width:760px;margin:34px auto 0;text-align:left;background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.65);border-radius:28px;padding:26px;box-shadow:0 18px 40px rgba(0,0,0,.18)}.leadWrap h3{font-size:26px;letter-spacing:-.02em}.leadWrap p{margin:6px 0 18px!important;font-size:15px!important}.leadGrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.leadGrid .full{grid-column:1/-1}.leadGrid input,.leadGrid select,.leadGrid textarea{width:100%;border:1px solid #ddd5c6;border-radius:15px;padding:13px 14px;font:inherit;background:#fff}.leadGrid textarea{min-height:96px;resize:vertical}.leadBtn{margin-top:14px;width:100%;border:0;background:#141310;color:#fff;border-radius:999px;padding:15px;font-weight:850;font-size:16px;cursor:pointer}#leadStatus{margin-top:12px;font-weight:750;color:#0f766e;min-height:24px}#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,80px);z-index:220;background:#141310;color:#fff;padding:13px 18px;border-radius:999px;font-weight:800;box-shadow:0 14px 32px rgba(0,0,0,.28);transition:.4s}#toast.show{transform:translate(-50%,0)}@media(max-width:640px){#roamBot{width:76px;height:76px;bottom:14px;right:14px}#roamBot.left{left:14px}#botBubble{bottom:96px;right:18px;max-width:210px}#botBubble.left{left:18px}.leadGrid{grid-template-columns:1fr}#chatPanel{right:14px;bottom:14px}}@media(prefers-reduced-motion:reduce){.orb,#roamBot .botBody{animation:none}#roamBot,#botBubble{transition:none}}*,*:before,*:after{box-sizing:border-box}html{scrollbar-gutter:stable}body.lock{overflow:hidden}.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.hero-meta span,.hero-meta a{border:1px solid var(--line);background:rgba(255,255,255,.72);border-radius:999px;padding:9px 13px;font-size:13px;font-weight:800}.hero-meta a{background:#141310;color:#fff}.case-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.case-btn{border:0;background:#141310;color:#fff;border-radius:999px;padding:13px 19px;font:inherit;font-weight:850;cursor:pointer}.case-btn.alt{background:#fff;color:#141310;border:1px solid var(--line)}.proof-grid,.write-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.proof-card,.write-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 18px 45px rgba(20,19,16,.07)}.proof-card h3,.write-card h3{font-size:22px;line-height:1.2;margin:10px 0}.proof-card p,.write-card p{color:#555044}.proof-card a,.write-card button{font-weight:900;color:#0f766e;background:none;border:0;padding:0;font:inherit;cursor:pointer}.tagline{font-size:12px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#0f766e}.faq details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin-bottom:10px}.faq summary{font-weight:900;cursor:pointer}.faq p{color:#555044;margin-top:10px}.site-footer{border-top:1px solid var(--line);padding:34px 0 110px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#6d675c;font-weight:700}.site-footer a{margin-right:16px}#chatBackdrop{position:fixed;inset:0;background:rgba(20,19,16,.28);z-index:189;opacity:0;pointer-events:none;transition:.3s}#chatBackdrop.open{opacity:1;pointer-events:auto}#chatPanel{inset:auto 14px 14px auto;width:min(410px,calc(100vw - 28px));height:min(640px,calc(100dvh - 28px));max-height:calc(100dvh - 28px);visibility:hidden;transform:translateY(18px) scale(.98);transform-origin:bottom right}#chatPanel.left{inset:auto auto 14px 14px;transform-origin:bottom left}#chatPanel.open{visibility:visible;transform:none}.chatHead,.chipsRow,.chatForm{flex:0 0 auto}#chatMsgs{min-height:0;overscroll-behavior:contain}.msg{overflow-wrap:anywhere}#botBubble{width:max-content;max-width:min(280px,calc(100vw - 32px));overflow-wrap:anywhere}#detailModal{position:fixed;inset:0;z-index:210;display:grid;place-items:center;padding:14px;visibility:hidden;opacity:0;transition:.3s}#detailModal.open{visibility:visible;opacity:1}#detailModal .shade{position:absolute;inset:0;background:rgba(20,19,16,.55)}#detailCard{position:relative;width:min(860px,100%);max-height:calc(100dvh - 28px);overflow:auto;background:#fffdf8;border-radius:30px;padding:clamp(24px,5vw,52px);box-shadow:0 24px 56px rgba(0,0,0,.35);transform:translateY(18px) scale(.98);transition:.3s}#detailModal.open #detailCard{transform:none}#detailClose{position:sticky;float:right;top:0;width:42px;height:42px;border:0;border-radius:50%;background:#141310;color:#fff;font-size:22px;cursor:pointer;z-index:2}#detailCard .kicker{font-size:12px;font-weight:950;letter-spacing:.14em;text-transform:uppercase;color:#0f766e}#detailCard h2{font-size:clamp(34px,6vw,62px);line-height:1.02;letter-spacing:-.04em;margin:12px 50px 18px 0}#detailCard p{font-size:18px;color:#454037;margin-bottom:16px}.detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}.detail-grid div{background:#f3efe4;border-radius:18px;padding:17px}.detail-grid b{display:block;margin-bottom:6px}.detail-link{display:inline-block;background:#0d9488;color:#fff;border-radius:999px;padding:13px 19px;font-weight:900}@media(max-width:800px){.proof-grid,.write-grid,.detail-grid{grid-template-columns:1fr}}@media(max-width:640px){#chatPanel,#chatPanel.left{inset:8px;width:auto;height:auto;max-height:none;border-radius:24px}#botBubble{max-width:calc(100vw - 110px)}}#chatPanel{transition:opacity .3s ease,transform .3s ease,visibility .3s;overflow:hidden;isolation:isolate}#chatMsgs{position:relative;width:100%;flex:1 1 auto;min-height:0;display:flex;flex-direction:column;align-items:flex-start;overflow-y:auto;overflow-x:hidden}#chatMsgs .msg{position:static;display:block;flex:0 0 auto;box-sizing:border-box;white-space:pre-wrap;word-break:normal;overflow-wrap:break-word;line-height:1.5}#chatMsgs .msg.bot{align-self:flex-start;width:min(88%,350px);max-width:min(88%,350px)}#chatMsgs .msg.me{align-self:flex-end;width:fit-content;max-width:min(88%,350px)}#chatMsgs .msg.typing{width:auto}body.lock #botBubble,body.lock #roamBot{opacity:0!important;visibility:hidden!important;pointer-events:none!important}#botBubble{width:min(280px,calc(100vw - 44px));max-width:min(280px,calc(100vw - 44px));white-space:normal;word-break:normal;overflow-wrap:break-word;line-height:1.45}@media(max-width:640px){#botBubble{width:min(240px,calc(100vw - 110px));max-width:min(240px,calc(100vw - 110px))}#chatMsgs .msg.bot{width:min(92%,350px);max-width:min(92%,350px)}}.nav{background:rgba(255,253,248,.96)}.leadWrap{background:rgba(255,255,255,.94)}#chatBackdrop{}#detailModal .shade{}.orb{filter:none;opacity:.16;animation:none;background:radial-gradient(circle,rgba(13,148,136,.55),transparent 70%)}.vision .scan{animation:scanLite 3.4s ease-in-out infinite;top:0}@keyframes scanLite{0%,100%{transform:translateY(-90px)}50%{transform:translateY(420px)}}.marquee .track{will-change:transform}body.paused *,.off *{animation-play-state:paused!important}@media(max-width:760px){.orbit,.spark,.cursor-arrow,.spin-badge,.cover .ring-deco,.dark:after{animation:none}.browser,.phone,.bot,.float-card,.cover .mini-bot{animation-duration:9s}.card,.browser,.phone,.vision{box-shadow:0 18px 40px rgba(20,19,16,.16)}}@media(prefers-reduced-motion:reduce){.orb{display:none}}@media(pointer:coarse){#cursorGlow{display:none}}</style>
 </head>
 <body>
-
 <header><div class="wrap"><div class="nav">
-  <a class="logo" href="#top">ClientFlow <span>AI</span></a>
-  <nav class="links"><a href="#work">Work</a><a href="#systems">Systems</a><a href="#about">About</a><a href="#lab">Lab</a><a href="#writing">Writing</a><a href="#faq">FAQ</a></nav>
-  <a class="pill" href="#contact">Work with us</a>
+<a class="logo" href="#top">ClientFlow <span>AI</span></a>
+<nav class="links"><a href="#work">Work</a><a href="#systems">Systems</a><a href="#about">About</a><a href="#lab">Lab</a><a href="#writing">Writing</a><a href="#faq">FAQ</a></nav>
+<a class="pill" href="#contact">Work with us</a>
 </div></div></header>
-
 <div class="side-rail left">ClientFlow AI — Automation — Vision</div><div class="side-rail right">Founder &amp; CEO — Haseeb Rasool</div>
 <main id="top" class="wrap">
-
-  <div class="hero">
-    <div class="hero-copy">
-    <div class="who rv">
-      <img decoding="async" src="haseeb-photo.webp" alt="Haseeb Rasool">
-      <div>
-        <div class="name">Haseeb Rasool</div>
-        <div class="avail"><span class="dot"></span> Founder &amp; CEO, ClientFlow AI · AI Engineer</div>
-      </div>
-    </div>
-    <h1 class="rv">AI products, automation &amp; <span class="rot" id="rot">vision.</span><br>Built to do real work.</h1>
-    <p class="lead rv">These days I help <b>businesses get customers</b> with websites, booking and AI systems — and build <b>AI products</b> of my own. I get deep into the problem: what to build, what to skip, and the system itself.</p>
-    <a class="see rv" href="#work">See selected work <span class="arr">↓</span></a>
-    <div class="hero-meta rv"><span>● Available for AI systems</span><span>Pakistan · UTC+5 · <b id="pktClock">--:--</b> PKT</span><a href="Haseeb_Rasool_CV.pdf" download>Download CV ↓</a></div>
-    </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="orbit o2"><i></i></div><div class="orbit o1"><i></i></div>
-      <div class="portrait-stage"><img decoding="async" src="haseeb-photo.webp" alt=""></div>
-      <svg class="bot" viewBox="0 0 160 150" aria-hidden="true"><line x1="80" y1="18" x2="80" y2="42" stroke="#141310" stroke-width="7" stroke-linecap="round"/><circle cx="80" cy="14" r="10" fill="#f59e0b"/><rect x="24" y="40" width="112" height="88" rx="30" fill="#141310"/><rect x="38" y="54" width="84" height="58" rx="22" fill="#ccfbf1"/><circle class="eye" cx="63" cy="80" r="8" fill="#0d9488"/><circle class="eye" cx="97" cy="80" r="8" fill="#0d9488"/><path d="M62 98 Q80 112 98 98" fill="none" stroke="#141310" stroke-width="6" stroke-linecap="round"/><rect x="8" y="72" width="16" height="34" rx="8" fill="#0d9488"/><rect x="136" y="72" width="16" height="34" rx="8" fill="#ec4899"/></svg><svg class="spin-badge" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="circ" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/></defs><circle cx="60" cy="60" r="58" fill="#f59e0b"/><circle cx="60" cy="60" r="34" fill="#fffdf8"/><text font-size="11.5" font-weight="900" letter-spacing="2.5" fill="#141310"><textPath href="#circ">CLIENTFLOW AI • FOUNDER &amp; CEO • </textPath></text><text x="60" y="68" text-anchor="middle" font-size="24" font-weight="900" fill="#0d9488">CF</text></svg><svg class="cursor-arrow" viewBox="0 0 40 48" aria-hidden="true"><path d="M6 3 L34 27 L21 30 L27 44 L19 47 L13 33 L5 41 Z" fill="#fff" stroke="#141310" stroke-width="3" stroke-linejoin="round"/></svg>
-      <div class="float-card fc-chat">💬 AI Chat<small>Replying to customers</small></div>
-      <div class="float-card fc-book">📅 New booking<small>Website → confirmed</small></div>
-      <div class="float-card fc-auto">⚙️ Automation ON<small>Follow-up sent</small></div>
-      <div class="float-card fc-live">● ClientFlow Live<small>Systems working</small></div>
-      <span class="spark s1">✦</span><span class="spark s2">✦</span><span class="spark s3">✦</span>
-    </div>
-  </div>
-
-  <div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
-
-  <section id="work">
-
-    <article class="case rv">
-      <a class="cover cover-red" href="https://careerpath-ai-rosy.vercel.app" target="_blank" rel="noopener">
-        <span class="ring-deco"></span><span class="sticker a">✦ Live AI Product</span><span class="sticker b">70 Careers →</span><svg class="mini-bot" viewBox="0 0 160 150" aria-hidden="true"><line x1="80" y1="18" x2="80" y2="42" stroke="#141310" stroke-width="7" stroke-linecap="round"/><circle cx="80" cy="14" r="10" fill="#f59e0b"/><rect x="24" y="40" width="112" height="88" rx="30" fill="#141310"/><rect x="38" y="54" width="84" height="58" rx="22" fill="#ccfbf1"/><circle class="eye" cx="63" cy="80" r="8" fill="#0d9488"/><circle class="eye" cx="97" cy="80" r="8" fill="#0d9488"/><path d="M62 98 Q80 112 98 98" fill="none" stroke="#141310" stroke-width="6" stroke-linecap="round"/><rect x="8" y="72" width="16" height="34" rx="8" fill="#0d9488"/><rect x="136" y="72" width="16" height="34" rx="8" fill="#ec4899"/></svg><span class="bigletter">C</span><span class="view">View live product →</span>
-        <div class="browser">
-          <div class="bar"><i></i><i></i><i></i><span class="url">careerpath-ai-rosy.vercel.app</span></div>
-          <div class="screen" id="slides">
-            <div class="slide on"><div class="k">CareerPath AI</div><h4>Find the career that fits you.</h4><p>AI guidance across 70 careers — skills, roadmap and next steps, in one place.</p><div class="chips"><span>70 careers</span><span>Live product</span><span>FastAPI + React</span></div></div>
-            <div class="slide"><div class="k">Roadmaps</div><h4>A clear path, step by step.</h4><p>Not random advice — a structured roadmap from where you are to where you want to be.</p><div class="chips"><span>Skills</span><span>Milestones</span><span>Next step</span></div></div>
-            <div class="slide"><div class="k">Shipped</div><h4>Live on the web, today.</h4><p>Built end to end and deployed — backend, frontend and AI working together.</p><div class="chips"><span>Python</span><span>TypeScript</span><span>Vercel</span></div></div>
-            <div class="dots" id="dots"><i class="on"></i><i></i><i></i></div>
-          </div>
-        </div>
-      </a>
-      <h2>CareerPath AI. Students kept asking which career to choose. Now the answer is a product.</h2>
-      <p class="desc">An AI career-guidance platform covering 70 careers, live on the web. FastAPI backend, React / TypeScript frontend — designed, built and shipped end to end.</p>
-      <div class="metrics">
-        <div class="metric"><div class="num"><span data-count="70">0</span></div><div class="lab">careers covered</div></div>
-        <div class="metric"><div class="num">Live</div><div class="lab">deployed and public</div></div>
-      </div><div class="case-actions"><button class="case-btn" data-detail="careerpath">View full case →</button><a class="case-btn alt" href="https://careerpath-ai-rosy.vercel.app" target="_blank" rel="noopener">Open live product ↗</a></div>
-    </article>
-
-    <article class="case rv">
-      <a class="cover cover-plum" href="https://github.com/haseebrasool11/offline-viva-coach" target="_blank" rel="noopener">
-        <span class="ring-deco"></span><span class="sticker a">🎙 Voice AI</span><span class="sticker b">100% Offline</span><svg class="mini-bot" viewBox="0 0 160 150" aria-hidden="true"><line x1="80" y1="18" x2="80" y2="42" stroke="#141310" stroke-width="7" stroke-linecap="round"/><circle cx="80" cy="14" r="10" fill="#f59e0b"/><rect x="24" y="40" width="112" height="88" rx="30" fill="#141310"/><rect x="38" y="54" width="84" height="58" rx="22" fill="#ccfbf1"/><circle class="eye" cx="63" cy="80" r="8" fill="#0d9488"/><circle class="eye" cx="97" cy="80" r="8" fill="#0d9488"/><path d="M62 98 Q80 112 98 98" fill="none" stroke="#141310" stroke-width="6" stroke-linecap="round"/><rect x="8" y="72" width="16" height="34" rx="8" fill="#0d9488"/><rect x="136" y="72" width="16" height="34" rx="8" fill="#ec4899"/></svg><span class="bigletter">V</span><span class="view">View on GitHub →</span>
-        <div class="phone"><div class="scr">
-          <div class="k">Offline Viva Coach</div>
-          <h4>Practice speaking. No internet needed.</h4>
-          <p>Your voice, scored on your own machine.</p>
-          <div class="wave" id="wave"></div>
-          <div class="score"><span>Speaking speed</span><b>142 wpm</b></div>
-          <div class="score"><span>Delivery score</span><b>8.4 / 10</b></div>
-          <div class="score"><span>Internet</span><b>Not required</b></div>
-        </div></div>
-      </a>
-      <h2>Offline Viva Coach. I built it for students who freeze in vivas — starting with myself.</h2>
-      <p class="desc">A speech-practice coach using faster-whisper that runs fully offline: speaking speed and delivery scoring, no cloud, no account, no internet.</p>
-      <div class="metrics">
-        <div class="metric"><div class="num">100%</div><div class="lab">offline, on-device</div></div>
-        <div class="metric"><div class="num">Open</div><div class="lab">source on GitHub</div></div>
-      </div><div class="case-actions"><button class="case-btn" data-detail="viva">View full case →</button><a class="case-btn alt" href="https://github.com/haseebrasool11/offline-viva-coach" target="_blank" rel="noopener">Open GitHub ↗</a></div>
-    </article>
-
-
-    <article class="case rv">
-      <a class="cover cover-red" href="https://github.com/haseebrasool11/plan-to-code-robot" target="_blank" rel="noopener">
-        <span class="ring-deco"></span><span class="sticker a">🦾 Robotics</span><span class="sticker b">Safety Checked</span><svg class="mini-bot" viewBox="0 0 160 150" aria-hidden="true"><line x1="80" y1="18" x2="80" y2="42" stroke="#141310" stroke-width="7" stroke-linecap="round"/><circle cx="80" cy="14" r="10" fill="#f59e0b"/><rect x="24" y="40" width="112" height="88" rx="30" fill="#141310"/><rect x="38" y="54" width="84" height="58" rx="22" fill="#ccfbf1"/><circle class="eye" cx="63" cy="80" r="8" fill="#0d9488"/><circle class="eye" cx="97" cy="80" r="8" fill="#0d9488"/><path d="M62 98 Q80 112 98 98" fill="none" stroke="#141310" stroke-width="6" stroke-linecap="round"/><rect x="8" y="72" width="16" height="34" rx="8" fill="#0d9488"/><rect x="136" y="72" width="16" height="34" rx="8" fill="#ec4899"/></svg><span class="bigletter">R</span><span class="view">View on GitHub →</span>
-        <div class="phone"><div class="scr">
-          <div class="k">Plan-to-Code Robot</div>
-          <h4>Tell the robot. It writes the code.</h4>
-          <p>"Put the red cube in the box."</p>
-          <div class="score"><span>Plan</span><b>Generated</b></div>
-          <div class="score"><span>Safety check</span><b>PASS</b></div>
-          <div class="score"><span>Robot</span><b>Executes</b></div>
-        </div></div>
-      </a>
-      <h2>Plan-to-Code Robot. Plain English in, robot code out — checked before anything moves.</h2>
-      <p class="desc">A plain English instruction becomes a step-by-step plan, then generated Python robot code. A safety checker rejects unsafe commands, out-of-workspace moves and collision paths before the robot arm executes.</p>
-      <div class="metrics">
-        <div class="metric"><div class="num">5/5</div><div class="lab">tasks passed in tests</div></div>
-        <div class="metric"><div class="num">Python</div><div class="lab">planner, codegen, safety layer</div></div>
-      </div><div class="case-actions"><button class="case-btn" data-detail="robot">View full case →</button><a class="case-btn alt" href="https://github.com/haseebrasool11/plan-to-code-robot" target="_blank" rel="noopener">Open GitHub ↗</a></div>
-    </article>
-
-    <article class="case rv">
-      <div class="cover cover-teal">
-        <span class="ring-deco"></span><span class="sticker a">👁 Computer Vision</span><span class="sticker b">Real-time Tracking</span><svg class="mini-bot" viewBox="0 0 160 150" aria-hidden="true"><line x1="80" y1="18" x2="80" y2="42" stroke="#141310" stroke-width="7" stroke-linecap="round"/><circle cx="80" cy="14" r="10" fill="#f59e0b"/><rect x="24" y="40" width="112" height="88" rx="30" fill="#141310"/><rect x="38" y="54" width="84" height="58" rx="22" fill="#ccfbf1"/><circle class="eye" cx="63" cy="80" r="8" fill="#0d9488"/><circle class="eye" cx="97" cy="80" r="8" fill="#0d9488"/><path d="M62 98 Q80 112 98 98" fill="none" stroke="#141310" stroke-width="6" stroke-linecap="round"/><rect x="8" y="72" width="16" height="34" rx="8" fill="#0d9488"/><rect x="136" y="72" width="16" height="34" rx="8" fill="#ec4899"/></svg><span class="bigletter">G</span><span class="view">Computer vision →</span>
-        <div class="vision">
-          <div class="scan"></div>
-          <div class="face"><div class="mouth"></div></div>
-          <div class="vtags"><span>Gaze: centre</span><span>Face locked</span><span>Real-time</span></div>
-        </div>
-      </div>
-      <h2>Gaze Tracker &amp; Object Detection. Machines that see, frame by frame.</h2>
-      <p class="desc">Real-time gaze estimation with MediaPipe, and object detection with YOLO11n + OpenCV — vision systems built for real environments, not screenshots.</p>
-      <div class="metrics">
-        <div class="metric"><div class="num">2</div><div class="lab">vision systems built</div></div>
-        <div class="metric"><div class="num">Real-time</div><div class="lab">frame-by-frame tracking</div></div>
-      </div><div class="case-actions"><button class="case-btn" data-detail="vision">View full case →</button><button class="case-btn alt" data-ask="How do the Gaze Tracker and Object Detection work?">Ask the bot →</button></div>
-    </article>
-
-  </section>
-
-  <div class="dark rv">
-    <h2>AI builds fast. <em>I decide what to build.</em></h2>
-    <p>Every ClientFlow system starts from the business problem, not the tool. Website, booking, AI chat and automation — one connected system, checked before it goes live. This website was made the same way.</p>
-    <div class="flow"><span>Problem</span><span>→</span><span>System design</span><span>→</span><span class="on">AI build</span><span>→</span><span>Human check</span><span>→</span><span>Live</span></div>
-  </div>
-
-  <section>
-    <h2 class="sec-title rv">Numbers</h2>
-    <div class="numbers">
-      <div class="ncard rv"><div class="num"><span data-count="5">0</span>+</div><p>AI products built &amp; shipped</p></div>
-      <div class="ncard rv"><div class="num"><span data-count="70">0</span></div><p>careers inside CareerPath AI</p></div>
-      <div class="ncard rv"><div class="num">3.64</div><p>CGPA, BS Robotics &amp; AI</p></div>
-      <div class="ncard rv"><div class="num">PK → World</div><p>built in Pakistan, shipped globally</p></div>
-    </div>
-  </section>
-
-  <section id="systems">
-    <h2 class="sec-title rv">What ClientFlow does</h2>
-    <div class="grid">
-      <article class="card rv"><div class="no">01</div><h3>Website + Online Booking</h3><p>A proper business website where customers book themselves instead of calling and waiting. Clinics, salons, restaurants, real estate.</p></article>
-      <article class="card rv"><div class="no">02</div><h3>AI Chat &amp; Automation</h3><p>AI chatbots trained on your own documents (RAG), plus automation for follow-ups, reminders and repetitive work.</p></article>
-      <article class="card rv"><div class="no">03</div><h3>Commission-Free Ordering</h3><p>For cafes and restaurants: your own website and QR ordering with direct WhatsApp orders — no commission on every order.</p></article>
-      <article class="card rv"><div class="no">04</div><h3>Computer Vision Systems</h3><p>Detection, tracking and monitoring with modern vision models — YOLO, OpenCV, MediaPipe — for real environments.</p></article>
-    </div>
-  </section>
-
-  <section>
-    <h2 class="sec-title rv">Experience</h2>
-    <div class="xp rv">
-      <div class="row"><div class="idx">1.</div><div><h3>Founder &amp; CEO</h3><div class="org">ClientFlow AI</div></div><div class="when">2026 → Present</div></div>
-      <div class="row"><div class="idx">2.</div><div><h3>AI Engineer — Products</h3><div class="org">CareerPath AI · Offline Viva Coach · Gaze Tracker</div></div><div class="when">2025 → Present</div></div>
-      <div class="row"><div class="idx">3.</div><div><h3>BS Robotics &amp; Artificial Intelligence</h3><div class="org">University of Lahore (in progress, CGPA 3.64)</div></div><div class="when">2025 → Present</div></div>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="about">
-      <div class="photo rv"><img decoding="async" src="haseeb-photo.webp" alt="Haseeb Rasool, Founder and CEO of ClientFlow AI"></div>
-      <div class="rv">
-        <h2>I build AI systems, then I stand behind them.</h2>
-        <p>I'm Haseeb Rasool, AI Engineer and Founder &amp; CEO of ClientFlow AI. I build and deploy practical AI end to end — machine learning, computer vision, LLM/RAG applications, automation and full-stack AI products with Python, FastAPI and React/TypeScript.</p>
-        <p>ClientFlow AI is one connected system: products that prove the engineering, and business systems that use the same engineering to bring customers in. No fake clients, no inflated claims — the work above is the proof.</p>
-        <div class="socials">
-          <a href="https://www.linkedin.com/in/haseeb-rasool-ai" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a href="https://github.com/haseebrasool11" target="_blank" rel="noopener">GitHub ↗</a>
-          <a href="https://www.instagram.com/haseebrasoolbhatti" target="_blank" rel="noopener">Instagram ↗</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="lab">
-    <h2 class="sec-title rv">The Lab</h2>
-    <div class="lab rv">
-      <a class="row" href="https://github.com/haseebrasool11" target="_blank" rel="noopener"><h3>Open-source tools &amp; experiments</h3><span class="tag">GitHub →</span></a>
-      <div class="row"><h3>Marks Prediction API — ML as a REST service</h3><span class="tag">Machine Learning</span></div>
-      <div class="row"><h3>AI explained simply, in clear English</h3><span class="tag">Education</span></div>
-      <div class="row"><h3>New models tested, results measured honestly</h3><span class="tag">Research</span></div>
-    </div>
-  </section>
-
-
-  <section id="proof"><h2 class="sec-title rv">Proof, not promises</h2><div class="proof-grid">
-      <article class="proof-card rv"><div class="tagline">Live product</div><h3>CareerPath AI is public</h3><p>Open it, use it, check the work yourself — no screenshot-only portfolio.</p><a href="https://careerpath-ai-rosy.vercel.app" target="_blank" rel="noopener">Open live product ↗</a></article>
-      <article class="proof-card rv"><div class="tagline">Open source</div><h3>Code you can inspect</h3><p>Offline Viva Coach and other experiments are on GitHub, built in the open.</p><a href="https://github.com/haseebrasool11" target="_blank" rel="noopener">View GitHub ↗</a></article>
-      <article class="proof-card rv"><div class="tagline">Professional profile</div><h3>Recommendations on LinkedIn</h3><p>ClientFlow does not invent testimonials. Real profile, real work, real links.</p><a href="https://www.linkedin.com/in/haseeb-rasool-ai" target="_blank" rel="noopener">View LinkedIn ↗</a></article>
-  </div></section>
-  <section id="writing"><h2 class="sec-title rv">Writing</h2><div class="write-grid">
-      <article class="write-card rv"><div class="tagline">AI Systems</div><h3>AI builds fast. Decide what to build first.</h3><p>Why ClientFlow starts from the business problem, not the tool.</p><button data-detail="write1">Read note →</button></article>
-      <article class="write-card rv"><div class="tagline">Business</div><h3>Your customers are already on WhatsApp</h3><p>So the system should meet them there — website, booking and follow-up together.</p><button data-detail="write2">Read note →</button></article>
-      <article class="write-card rv"><div class="tagline">Products</div><h3>Offline AI is a feature, not a limitation</h3><p>What building Offline Viva Coach taught me about privacy and speed.</p><button data-detail="write3">Read note →</button></article>
-  </div></section>
-  <section id="faq" class="faq"><h2 class="sec-title rv">Questions</h2>
-    <details class="rv"><summary>Do I get a demo first, or pay first?</summary><p>You see a working demo and plan first. We only move forward once you understand the system and like it.</p></details>
-    <details class="rv"><summary>Can I get booking and WhatsApp together with the website?</summary><p>Yes. Website, online booking, WhatsApp enquiries, AI chat and follow-up automation can be built as one connected system.</p></details>
-    <details class="rv"><summary>How does commission-free ordering work for a restaurant?</summary><p>Customers order directly from your own website or QR menu and the order arrives on WhatsApp — no platform commission on every order.</p></details>
-    <details class="rv"><summary>How is the price decided?</summary><p>By scope: pages, booking, chatbot data, automation and integrations. After the demo plan you get a clear quote, with no hidden charges.</p></details>
-  </section>
-  <section class="contact" id="contact">
-    <h2 class="rv">Have a problem<br><em>AI can solve?</em></h2>
-    <p class="rv">Tell us about your business or idea. We'll show you a working demo of the system before you commit to anything.</p>
-    <a class="mail rv" href="mailto:growthwithhaseeb.ai@gmail.com">growthwithhaseeb.ai@gmail.com</a>
-    <div class="rv" style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:18px 0">
-      <a href="https://wa.me/923044126037?text=Assalam-o-Alaikum%20Haseeb%2C%20I%20need%20a%20ClientFlow%20AI%20system%20for%20my%20business." target="_blank" rel="noopener" style="background:#25D366;color:#fff;font-weight:800;padding:14px 26px;border-radius:999px">💬 WhatsApp: +92 304 4126037</a>
-      <a href="tel:+923044126037" style="border:2px solid currentColor;font-weight:800;padding:12px 24px;border-radius:999px">📞 Call</a>
-      <a href="https://www.linkedin.com/in/haseeb-rasool-ai" target="_blank" rel="noopener" style="border:2px solid currentColor;font-weight:800;padding:12px 24px;border-radius:999px">LinkedIn</a>
-      <a href="https://github.com/haseebrasool11" target="_blank" rel="noopener" style="border:2px solid currentColor;font-weight:800;padding:12px 24px;border-radius:999px">GitHub</a>
-    </div>
-    <form class="leadWrap rv" id="leadForm">
-      <h3>Start your ClientFlow system</h3>
-      <p>Share your business details. You will get a working demo plan first, then you decide.</p>
-      <div class="leadGrid">
-        <input name="name" required placeholder="Your name">
-        <input name="business" required placeholder="Business name">
-        <input name="contact" required placeholder="WhatsApp or email">
-        <select name="service" required><option value="">Select service</option><option>Website + Booking</option><option>AI Chatbot / RAG</option><option>Automation</option><option>Commission-Free Ordering</option><option>Computer Vision</option><option>Custom AI Product</option></select>
-        <textarea class="full" name="message" required placeholder="What system do you need?"></textarea>
-      </div>
-      <button class="leadBtn" type="submit">Send Request →</button>
-      <div id="leadStatus" role="status"></div>
-    </form>
-
-  </section>
-
+<div class="hero">
+<div class="hero-copy">
+<div class="who rv">
+<img fetchpriority="high" width="640" height="553" decoding="async" src="haseeb-photo.webp" alt="Haseeb Rasool">
+<div>
+<div class="name">Haseeb Rasool</div>
+<div class="avail"><span class="dot"></span> Founder &amp; CEO, ClientFlow AI · AI Engineer</div>
+</div>
+</div>
+<h1 class="rv">AI products, automation &amp; <span class="rot" id="rot">vision.</span><br>Built to do real work.</h1>
+<p class="lead rv">These days I help <b>businesses get customers</b> with websites, booking and AI systems — and build <b>AI products</b> of my own. I get deep into the problem: what to build, what to skip, and the system itself.</p>
+<a class="see rv" href="#work">See selected work <span class="arr">↓</span></a>
+<div class="hero-meta rv"><span>● Available for AI systems</span><span>Pakistan · UTC+5 · <b id="pktClock">--:--</b> PKT</span><a href="Haseeb_Rasool_CV.pdf" download>Download CV ↓</a></div>
+</div>
+<div class="hero-art" aria-hidden="true">
+<div class="orbit o2"><i></i></div><div class="orbit o1"><i></i></div>
+<div class="portrait-stage"><img loading="lazy" width="640" height="553" decoding="async" src="haseeb-photo.webp" alt=""></div>
+<svg class="bot" viewBox="0 0 160 150" aria-hidden="true"><line x1="80" y1="18" x2="80" y2="42" stroke="#141310" stroke-width="7" stroke-linecap="round"/><circle cx="80" cy="14" r="10" fill="#f59e0b"/><rect x="24" y="40" width="112" height="88" rx="30" fill="#141310"/><rect x="38" y="54" width="84" height="58" rx="22" fill="#ccfbf1"/><circle class="eye" cx="63" cy="80" r="8" fill="#0d9488"/><circle class="eye" cx="97" cy="80" r="8" fill="#0d9488"/><path d="M62 98 Q80 112 98 98" fill="none" stroke="#141310" stroke-width="6" stroke-linecap="round"/><rect x="8" y="72" width="16" height="34" rx="8" fill="#0d9488"/><rect x="136" y="72" width="16" height="34" rx="8" fill="#ec4899"/></svg><svg class="spin-badge" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="circ" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/></defs><circle cx="60" cy="60" r="58" fill="#f59e0b"/><circle cx="60" cy="60" r="34" fill="#fffdf8"/><text font-size="11.5" font-weight="900" letter-spacing="2.5" fill="#141310"><textPath href="#circ">CLIENTFLOW AI • FOUNDER &amp; CEO • </textPath></text><text x="60" y="68" text-anchor="middle" font-size="24" font-weight="900" fill="#0d9488">CF</text></svg><svg class="cursor-arrow" viewBox="0 0 40 48" aria-hidden="true"><path d="M6 3 L34 27 L21 30 L27 44 L19 47 L13 33 L5 41 Z" fill="#fff" stroke="#141310" stroke-width="3" stroke-linejoin="round"/></svg>
+<div class="float-card fc-chat">💬 AI Chat<small>Replying to customers</small></div>
+<div class="float-card fc-book">📅 New booking<small>Website → confirmed</small></div>
+<div class="float-card fc-auto">⚙️ Automation ON<small>Follow-up sent</small></div>
+<div class="float-card fc-live">● ClientFlow Live<small>Systems working</small></div>
+<span class="spark s1">✦</span><span class="spark s2">✦</span><span class="spark s3">✦</span>
+</div>
+</div>
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+<section id="work">
+<article class="case rv">
+<a class="cover cover-red" href="https://careerpath-ai-rosy.vercel.app" target="_blank" rel="noopener">
+<span class="ring-deco"></span><span class="sticker a">✦ Live AI Product</span><span class="sticker b">70 Careers →</span><svg class="mini-bot" viewBox="0 0 160 150" aria-hidden="true"><line x1="80" y1="18" x2="80" y2="42" stroke="#141310" stroke-width="7" stroke-linecap="round"/><circle cx="80" cy="14" r="10" fill="#f59e0b"/><rect x="24" y="40" width="112" height="88" rx="30" fill="#141310"/><rect x="38" y="54" width="84" height="58" rx="22" fill="#ccfbf1"/><circle class="eye" cx="63" cy="80" r="8" fill="#0d9488"/><circle class="eye" cx="97" cy="80" r="8" fill="#0d9488"/><path d="M62 98 Q80 112 98 98" fill="none" stroke="#141310" stroke-width="6" stroke-linecap="round"/><rect x="8" y="72" width="16" height="34" rx="8" fill="#0d9488"/><rect x="136" y="72" width="16" height="34" rx="8" fill="#ec4899"/></svg><span class="bigletter">C</span><span class="view">View live product →</span>
+<div class="browser">
+<div class="bar"><i></i><i></i><i></i><span class="url">careerpath-ai-rosy.vercel.app</span></div>
+<div class="screen" id="slides">
+<div class="slide on"><div class="k">CareerPath AI</div><h4>Find the career that fits you.</h4><p>AI guidance across 70 careers — skills, roadmap and next steps, in one place.</p><div class="chips"><span>70 careers</span><span>Live product</span><span>FastAPI + React</span></div></div>
+<div class="slide"><div class="k">Roadmaps</div><h4>A clear path, step by step.</h4><p>Not random advice — a structured roadmap from where you are to where you want to be.</p><div class="chips"><span>Skills</span><span>Milestones</span><span>Next step</span></div></div>
+<div class="slide"><div class="k">Shipped</div><h4>Live on the web, today.</h4><p>Built end to end and deployed — backend, frontend and AI working together.</p><div class="chips"><span>Python</span><span>TypeScript</span><span>Vercel</span></div></div>
+<div class="dots" id="dots"><i class="on"></i><i></i><i></i></div>
+</div>
+</div>
+</a>
+<h2>CareerPath AI. Students kept asking which career to choose. Now the answer is a product.</h2>
+<p class="desc">An AI career-guidance platform covering 70 careers, live on the web. FastAPI backend, React / TypeScript frontend — designed, built and shipped end to end.</p>
+<div class="metrics">
+<div class="metric"><div class="num"><span data-count="70">0</span></div><div class="lab">careers covered</div></div>
+<div class="metric"><div class="num">Live</div><div class="lab">deployed and public</div></div>
+</div><div class="case-actions"><button class="case-btn" data-detail="careerpath">View full case →</button><a class="case-btn alt" href="https://careerpath-ai-rosy.vercel.app" target="_blank" rel="noopener">Open live product ↗</a></div>
+</article>
+<article class="case rv">
+<a class="cover cover-plum" href="https://github.com/haseebrasool11/offline-viva-coach" target="_blank" rel="noopener">
+<span class="ring-deco"></span><span class="sticker a">🎙 Voice AI</span><span class="sticker b">100% Offline</span><svg class="mini-bot" viewBox="0 0 160 150" aria-hidden="true"><line x1="80" y1="18" x2="80" y2="42" stroke="#141310" stroke-width="7" stroke-linecap="round"/><circle cx="80" cy="14" r="10" fill="#f59e0b"/><rect x="24" y="40" width="112" height="88" rx="30" fill="#141310"/><rect x="38" y="54" width="84" height="58" rx="22" fill="#ccfbf1"/><circle class="eye" cx="63" cy="80" r="8" fill="#0d9488"/><circle class="eye" cx="97" cy="80" r="8" fill="#0d9488"/><path d="M62 98 Q80 112 98 98" fill="none" stroke="#141310" stroke-width="6" stroke-linecap="round"/><rect x="8" y="72" width="16" height="34" rx="8" fill="#0d9488"/><rect x="136" y="72" width="16" height="34" rx="8" fill="#ec4899"/></svg><span class="bigletter">V</span><span class="view">View on GitHub →</span>
+<div class="phone"><div class="scr">
+<div class="k">Offline Viva Coach</div>
+<h4>Practice speaking. No internet needed.</h4>
+<p>Your voice, scored on your own machine.</p>
+<div class="wave" id="wave"></div>
+<div class="score"><span>Speaking speed</span><b>142 wpm</b></div>
+<div class="score"><span>Delivery score</span><b>8.4 / 10</b></div>
+<div class="score"><span>Internet</span><b>Not required</b></div>
+</div></div>
+</a>
+<h2>Offline Viva Coach. I built it for students who freeze in vivas — starting with myself.</h2>
+<p class="desc">A speech-practice coach using faster-whisper that runs fully offline: speaking speed and delivery scoring, no cloud, no account, no internet.</p>
+<div class="metrics">
+<div class="metric"><div class="num">100%</div><div class="lab">offline, on-device</div></div>
+<div class="metric"><div class="num">Open</div><div class="lab">source on GitHub</div></div>
+</div><div class="case-actions"><button class="case-btn" data-detail="viva">View full case →</button><a class="case-btn alt" href="https://github.com/haseebrasool11/offline-viva-coach" target="_blank" rel="noopener">Open GitHub ↗</a></div>
+</article>
+<article class="case rv">
+<a class="cover cover-red" href="https://github.com/haseebrasool11/plan-to-code-robot" target="_blank" rel="noopener">
+<span class="ring-deco"></span><span class="sticker a">🦾 Robotics</span><span class="sticker b">Safety Checked</span><svg class="mini-bot" viewBox="0 0 160 150" aria-hidden="true"><line x1="80" y1="18" x2="80" y2="42" stroke="#141310" stroke-width="7" stroke-linecap="round"/><circle cx="80" cy="14" r="10" fill="#f59e0b"/><rect x="24" y="40" width="112" height="88" rx="30" fill="#141310"/><rect x="38" y="54" width="84" height="58" rx="22" fill="#ccfbf1"/><circle class="eye" cx="63" cy="80" r="8" fill="#0d9488"/><circle class="eye" cx="97" cy="80" r="8" fill="#0d9488"/><path d="M62 98 Q80 112 98 98" fill="none" stroke="#141310" stroke-width="6" stroke-linecap="round"/><rect x="8" y="72" width="16" height="34" rx="8" fill="#0d9488"/><rect x="136" y="72" width="16" height="34" rx="8" fill="#ec4899"/></svg><span class="bigletter">R</span><span class="view">View on GitHub →</span>
+<div class="phone"><div class="scr">
+<div class="k">Plan-to-Code Robot</div>
+<h4>Tell the robot. It writes the code.</h4>
+<p>"Put the red cube in the box."</p>
+<div class="score"><span>Plan</span><b>Generated</b></div>
+<div class="score"><span>Safety check</span><b>PASS</b></div>
+<div class="score"><span>Robot</span><b>Executes</b></div>
+</div></div>
+</a>
+<h2>Plan-to-Code Robot. Plain English in, robot code out — checked before anything moves.</h2>
+<p class="desc">A plain English instruction becomes a step-by-step plan, then generated Python robot code. A safety checker rejects unsafe commands, out-of-workspace moves and collision paths before the robot arm executes.</p>
+<div class="metrics">
+<div class="metric"><div class="num">5/5</div><div class="lab">tasks passed in tests</div></div>
+<div class="metric"><div class="num">Python</div><div class="lab">planner, codegen, safety layer</div></div>
+</div><div class="case-actions"><button class="case-btn" data-detail="robot">View full case →</button><a class="case-btn alt" href="https://github.com/haseebrasool11/plan-to-code-robot" target="_blank" rel="noopener">Open GitHub ↗</a></div>
+</article>
+<article class="case rv">
+<div class="cover cover-teal">
+<span class="ring-deco"></span><span class="sticker a">👁 Computer Vision</span><span class="sticker b">Real-time Tracking</span><svg class="mini-bot" viewBox="0 0 160 150" aria-hidden="true"><line x1="80" y1="18" x2="80" y2="42" stroke="#141310" stroke-width="7" stroke-linecap="round"/><circle cx="80" cy="14" r="10" fill="#f59e0b"/><rect x="24" y="40" width="112" height="88" rx="30" fill="#141310"/><rect x="38" y="54" width="84" height="58" rx="22" fill="#ccfbf1"/><circle class="eye" cx="63" cy="80" r="8" fill="#0d9488"/><circle class="eye" cx="97" cy="80" r="8" fill="#0d9488"/><path d="M62 98 Q80 112 98 98" fill="none" stroke="#141310" stroke-width="6" stroke-linecap="round"/><rect x="8" y="72" width="16" height="34" rx="8" fill="#0d9488"/><rect x="136" y="72" width="16" height="34" rx="8" fill="#ec4899"/></svg><span class="bigletter">G</span><span class="view">Computer vision →</span>
+<div class="vision">
+<div class="scan"></div>
+<div class="face"><div class="mouth"></div></div>
+<div class="vtags"><span>Gaze: centre</span><span>Face locked</span><span>Real-time</span></div>
+</div>
+</div>
+<h2>Gaze Tracker &amp; Object Detection. Machines that see, frame by frame.</h2>
+<p class="desc">Real-time gaze estimation with MediaPipe, and object detection with YOLO11n + OpenCV — vision systems built for real environments, not screenshots.</p>
+<div class="metrics">
+<div class="metric"><div class="num">2</div><div class="lab">vision systems built</div></div>
+<div class="metric"><div class="num">Real-time</div><div class="lab">frame-by-frame tracking</div></div>
+</div><div class="case-actions"><button class="case-btn" data-detail="vision">View full case →</button><button class="case-btn alt" data-ask="How do the Gaze Tracker and Object Detection work?">Ask the bot →</button></div>
+</article>
+</section>
+<div class="dark rv">
+<h2>AI builds fast. <em>I decide what to build.</em></h2>
+<p>Every ClientFlow system starts from the business problem, not the tool. Website, booking, AI chat and automation — one connected system, checked before it goes live. This website was made the same way.</p>
+<div class="flow"><span>Problem</span><span>→</span><span>System design</span><span>→</span><span class="on">AI build</span><span>→</span><span>Human check</span><span>→</span><span>Live</span></div>
+</div>
+<section>
+<h2 class="sec-title rv">Numbers</h2>
+<div class="numbers">
+<div class="ncard rv"><div class="num"><span data-count="5">0</span>+</div><p>AI products built &amp; shipped</p></div>
+<div class="ncard rv"><div class="num"><span data-count="70">0</span></div><p>careers inside CareerPath AI</p></div>
+<div class="ncard rv"><div class="num">3.64</div><p>CGPA, BS Robotics &amp; AI</p></div>
+<div class="ncard rv"><div class="num">PK → World</div><p>built in Pakistan, shipped globally</p></div>
+</div>
+</section>
+<section id="systems">
+<h2 class="sec-title rv">What ClientFlow does</h2>
+<div class="grid">
+<article class="card rv"><div class="no">01</div><h3>Website + Online Booking</h3><p>A proper business website where customers book themselves instead of calling and waiting. Clinics, salons, restaurants, real estate.</p></article>
+<article class="card rv"><div class="no">02</div><h3>AI Chat &amp; Automation</h3><p>AI chatbots trained on your own documents (RAG), plus automation for follow-ups, reminders and repetitive work.</p></article>
+<article class="card rv"><div class="no">03</div><h3>Commission-Free Ordering</h3><p>For cafes and restaurants: your own website and QR ordering with direct WhatsApp orders — no commission on every order.</p></article>
+<article class="card rv"><div class="no">04</div><h3>Computer Vision Systems</h3><p>Detection, tracking and monitoring with modern vision models — YOLO, OpenCV, MediaPipe — for real environments.</p></article>
+</div>
+</section>
+<section>
+<h2 class="sec-title rv">Experience</h2>
+<div class="xp rv">
+<div class="row"><div class="idx">1.</div><div><h3>Founder &amp; CEO</h3><div class="org">ClientFlow AI</div></div><div class="when">2026 → Present</div></div>
+<div class="row"><div class="idx">2.</div><div><h3>AI Engineer — Products</h3><div class="org">CareerPath AI · Offline Viva Coach · Gaze Tracker</div></div><div class="when">2025 → Present</div></div>
+<div class="row"><div class="idx">3.</div><div><h3>BS Robotics &amp; Artificial Intelligence</h3><div class="org">University of Lahore (in progress, CGPA 3.64)</div></div><div class="when">2025 → Present</div></div>
+</div>
+</section>
+<section id="about">
+<div class="about">
+<div class="photo rv"><img loading="lazy" width="640" height="553" decoding="async" src="haseeb-photo.webp" alt="Haseeb Rasool, Founder and CEO of ClientFlow AI"></div>
+<div class="rv">
+<h2>I build AI systems, then I stand behind them.</h2>
+<p>I'm Haseeb Rasool, AI Engineer and Founder &amp; CEO of ClientFlow AI. I build and deploy practical AI end to end — machine learning, computer vision, LLM/RAG applications, automation and full-stack AI products with Python, FastAPI and React/TypeScript.</p>
+<p>ClientFlow AI is one connected system: products that prove the engineering, and business systems that use the same engineering to bring customers in. No fake clients, no inflated claims — the work above is the proof.</p>
+<div class="socials">
+<a href="https://www.linkedin.com/in/haseeb-rasool-ai" target="_blank" rel="noopener">LinkedIn ↗</a>
+<a href="https://github.com/haseebrasool11" target="_blank" rel="noopener">GitHub ↗</a>
+<a href="https://www.instagram.com/haseebrasoolbhatti" target="_blank" rel="noopener">Instagram ↗</a>
+</div>
+</div>
+</div>
+</section>
+<section id="lab">
+<h2 class="sec-title rv">The Lab</h2>
+<div class="lab rv">
+<a class="row" href="https://github.com/haseebrasool11" target="_blank" rel="noopener"><h3>Open-source tools &amp; experiments</h3><span class="tag">GitHub →</span></a>
+<div class="row"><h3>Marks Prediction API — ML as a REST service</h3><span class="tag">Machine Learning</span></div>
+<div class="row"><h3>AI explained simply, in clear English</h3><span class="tag">Education</span></div>
+<div class="row"><h3>New models tested, results measured honestly</h3><span class="tag">Research</span></div>
+</div>
+</section>
+<section id="proof"><h2 class="sec-title rv">Proof, not promises</h2><div class="proof-grid">
+<article class="proof-card rv"><div class="tagline">Live product</div><h3>CareerPath AI is public</h3><p>Open it, use it, check the work yourself — no screenshot-only portfolio.</p><a href="https://careerpath-ai-rosy.vercel.app" target="_blank" rel="noopener">Open live product ↗</a></article>
+<article class="proof-card rv"><div class="tagline">Open source</div><h3>Code you can inspect</h3><p>Offline Viva Coach and other experiments are on GitHub, built in the open.</p><a href="https://github.com/haseebrasool11" target="_blank" rel="noopener">View GitHub ↗</a></article>
+<article class="proof-card rv"><div class="tagline">Professional profile</div><h3>Recommendations on LinkedIn</h3><p>ClientFlow does not invent testimonials. Real profile, real work, real links.</p><a href="https://www.linkedin.com/in/haseeb-rasool-ai" target="_blank" rel="noopener">View LinkedIn ↗</a></article>
+</div></section>
+<section id="writing"><h2 class="sec-title rv">Writing</h2><div class="write-grid">
+<article class="write-card rv"><div class="tagline">AI Systems</div><h3>AI builds fast. Decide what to build first.</h3><p>Why ClientFlow starts from the business problem, not the tool.</p><button data-detail="write1">Read note →</button></article>
+<article class="write-card rv"><div class="tagline">Business</div><h3>Your customers are already on WhatsApp</h3><p>So the system should meet them there — website, booking and follow-up together.</p><button data-detail="write2">Read note →</button></article>
+<article class="write-card rv"><div class="tagline">Products</div><h3>Offline AI is a feature, not a limitation</h3><p>What building Offline Viva Coach taught me about privacy and speed.</p><button data-detail="write3">Read note →</button></article>
+</div></section>
+<section id="faq" class="faq"><h2 class="sec-title rv">Questions</h2>
+<details class="rv"><summary>Do I get a demo first, or pay first?</summary><p>You see a working demo and plan first. We only move forward once you understand the system and like it.</p></details>
+<details class="rv"><summary>Can I get booking and WhatsApp together with the website?</summary><p>Yes. Website, online booking, WhatsApp enquiries, AI chat and follow-up automation can be built as one connected system.</p></details>
+<details class="rv"><summary>How does commission-free ordering work for a restaurant?</summary><p>Customers order directly from your own website or QR menu and the order arrives on WhatsApp — no platform commission on every order.</p></details>
+<details class="rv"><summary>How is the price decided?</summary><p>By scope: pages, booking, chatbot data, automation and integrations. After the demo plan you get a clear quote, with no hidden charges.</p></details>
+</section>
+<section class="contact" id="contact">
+<h2 class="rv">Have a problem<br><em>AI can solve?</em></h2>
+<p class="rv">Tell us about your business or idea. We'll show you a working demo of the system before you commit to anything.</p>
+<a class="mail rv" href="mailto:growthwithhaseeb.ai@gmail.com">growthwithhaseeb.ai@gmail.com</a>
+<div class="rv" style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:18px 0">
+<a href="https://wa.me/923044126037?text=Assalam-o-Alaikum%20Haseeb%2C%20I%20need%20a%20ClientFlow%20AI%20system%20for%20my%20business." target="_blank" rel="noopener" style="background:#25D366;color:#fff;font-weight:800;padding:14px 26px;border-radius:999px">💬 WhatsApp: +92 304 4126037</a>
+<a href="tel:+923044126037" style="border:2px solid currentColor;font-weight:800;padding:12px 24px;border-radius:999px">📞 Call</a>
+<a href="https://www.linkedin.com/in/haseeb-rasool-ai" target="_blank" rel="noopener" style="border:2px solid currentColor;font-weight:800;padding:12px 24px;border-radius:999px">LinkedIn</a>
+<a href="https://github.com/haseebrasool11" target="_blank" rel="noopener" style="border:2px solid currentColor;font-weight:800;padding:12px 24px;border-radius:999px">GitHub</a>
+</div>
+<form class="leadWrap rv" id="leadForm">
+<h3>Start your ClientFlow system</h3>
+<p>Share your business details. You will get a working demo plan first, then you decide.</p>
+<div class="leadGrid">
+<input name="name" required placeholder="Your name">
+<input name="business" required placeholder="Business name">
+<input name="contact" required placeholder="WhatsApp or email">
+<select name="service" required><option value="">Select service</option><option>Website + Booking</option><option>AI Chatbot / RAG</option><option>Automation</option><option>Commission-Free Ordering</option><option>Computer Vision</option><option>Custom AI Product</option></select>
+<textarea class="full" name="message" required placeholder="What system do you need?"></textarea>
+</div>
+<button class="leadBtn" type="submit">Send Request →</button>
+<div id="leadStatus" role="status"></div>
+</form>
+</section>
 </main>
 <footer class="wrap site-footer"><div>© 2026 ClientFlow AI · Haseeb Rasool, Founder &amp; CEO</div><div><a href="#work">Work</a><a href="#systems">Systems</a><a href="#writing">Writing</a><a href="Haseeb_Rasool_CV.pdf" download>CV</a><a href="#top">Back to top ↑</a></div></footer>
 <div id="progress"></div><div class="orb orb-a"></div><div class="orb orb-b"></div><div id="cursorGlow"></div>
@@ -574,101 +234,81 @@ body.paused *{animation-play-state:paused!important}
 </button>
 <div id="chatBackdrop"></div>
 <aside id="chatPanel" role="dialog" aria-modal="true" aria-label="ClientFlow AI assistant">
- <div class="chatHead"><div class="avatar">🤖</div><div><b>ClientFlow Bot</b><small id="botStatus">Online · instant answers</small></div><button id="chatClose" aria-label="Close chat">×</button></div>
- <div id="chatMsgs"></div>
- <div class="chipsRow">
-  <button data-q="What does ClientFlow AI build?">Services</button>
-  <button data-q="I need a website and booking system">Website + Booking</button>
-  <button data-q="How will the AI chatbot and automation work?">AI Chatbot</button>
-  <button data-q="How do I get a demo?">Free Demo</button>
-  <button data-q="Who is Haseeb Rasool?">CEO</button>
- </div>
- <form class="chatForm" id="chatForm"><input id="chatInput" autocomplete="off" placeholder="Type your question…"><button>Send</button></form>
+<div class="chatHead"><div class="avatar">🤖</div><div><b>ClientFlow Bot</b><small id="botStatus">Online · instant answers</small></div><button id="chatClose" aria-label="Close chat">×</button></div>
+<div id="chatMsgs"></div>
+<div class="chipsRow">
+<button data-q="What does ClientFlow AI build?">Services</button>
+<button data-q="I need a website and booking system">Website + Booking</button>
+<button data-q="How will the AI chatbot and automation work?">AI Chatbot</button>
+<button data-q="How do I get a demo?">Free Demo</button>
+<button data-q="Who is Haseeb Rasool?">CEO</button>
+</div>
+<form class="chatForm" id="chatForm"><input id="chatInput" autocomplete="off" placeholder="Type your question…"><button>Send</button></form>
 </aside>
 <div id="detailModal" role="dialog" aria-modal="true" aria-label="Case detail"><div class="shade" data-close-detail></div><article id="detailCard"><button id="detailClose" aria-label="Close detail">×</button><div id="detailBody"></div></article></div>
 <div id="toast"></div>
-
-
 <footer><div class="wrap foot">
-  <div><b style="color:var(--ink)">ClientFlow AI</b> — Building AI systems that work in the real world.</div>
-  <div>Haseeb Rasool · Founder &amp; CEO · AI Engineer</div>
-  <div>© 2026 ClientFlow AI</div>
+<div><b style="color:var(--ink)">ClientFlow AI</b> — Building AI systems that work in the real world.</div>
+<div>Haseeb Rasool · Founder &amp; CEO · AI Engineer</div>
+<div>© 2026 ClientFlow AI</div>
 </div></footer>
-
 <script>
-// rotating hero word
 const words=["vision.","automation.","products.","systems."];
 let wi=0;const rot=document.getElementById("rot");
-setInterval(()=>{rot.classList.add("out");setTimeout(()=>{wi=(wi+1)%words.length;rot.textContent=words[wi];rot.classList.remove("out")},360)},2600);
-
-// marquee
+setInterval(()=>{if(document.hidden)return;rot.classList.add("out");setTimeout(()=>{wi=(wi+1)%words.length;rot.textContent=words[wi];rot.classList.remove("out")},360)},2600);
 const items=["AI Products","Computer Vision","LLM / RAG","Automation","Websites + Booking","Commission-Free Ordering","Python · FastAPI","React / TypeScript"];
 const seq=items.map(t=>"<span><b>✦</b> "+t+"</span>").join("");
 document.getElementById("track").innerHTML=seq+seq;
-
-// auto-rotating product slides
 const slides=document.querySelectorAll("#slides .slide"),dots=document.querySelectorAll("#dots i");
-let si=0;setInterval(()=>{slides[si].classList.remove("on");dots[si].classList.remove("on");si=(si+1)%slides.length;slides[si].classList.add("on");dots[si].classList.add("on")},3400);
-
-// waveform bars
+let si=0;setInterval(()=>{if(document.hidden)return;slides[si].classList.remove("on");dots[si].classList.remove("on");si=(si+1)%slides.length;slides[si].classList.add("on");dots[si].classList.add("on")},3400);
 const wave=document.getElementById("wave");
 for(let i=0;i<26;i++){const b=document.createElement("i");b.style.height=(18+Math.abs(Math.sin(i*.7))*52)+"px";b.style.animationDelay=(i*0.07)+"s";wave.appendChild(b)}
-
-// reveal on scroll
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll(".rv").forEach(el=>io.observe(el));
-
-// animated counters
 const cio=new IntersectionObserver(es=>es.forEach(e=>{
-  if(!e.isIntersecting)return;cio.unobserve(e.target);
-  const end=+e.target.dataset.count,t0=performance.now();
-  const tick=t=>{const p=Math.min((t-t0)/1300,1);e.target.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)};
-  requestAnimationFrame(tick);
+if(!e.isIntersecting)return;cio.unobserve(e.target);
+const end=+e.target.dataset.count,t0=performance.now();
+const tick=t=>{const p=Math.min((t-t0)/900,1);e.target.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)};
+requestAnimationFrame(tick);
 }),{threshold:.5});
 document.querySelectorAll("[data-count]").forEach(el=>cio.observe(el));
-
-// hero graphics parallax (bot / cards / portrait move with mouse)
 const art=document.querySelector('.hero-art');
 if(art&&matchMedia('(pointer:fine)').matches){
-  const layers=[[art.querySelector('.portrait-stage'),6],[art.querySelector('.bot'),18],[art.querySelector('.fc-chat'),24],[art.querySelector('.fc-book'),20],[art.querySelector('.fc-auto'),16],[art.querySelector('.fc-live'),13],[art.querySelector('.spin-badge'),10]];
-  addEventListener('mousemove',e=>{
-    const x=(e.clientX/innerWidth-.5),y=(e.clientY/innerHeight-.5);
-    layers.forEach(([el,d])=>{if(el)el.style.translate=`${x*d}px ${y*d}px`});
-  },{passive:true});
+const layers=[[art.querySelector('.portrait-stage'),6],[art.querySelector('.bot'),18],[art.querySelector('.fc-chat'),24],[art.querySelector('.fc-book'),20],[art.querySelector('.fc-auto'),16],[art.querySelector('.fc-live'),13],[art.querySelector('.spin-badge'),10]];
+addEventListener('mousemove',e=>{
+const x=(e.clientX/innerWidth-.5),y=(e.clientY/innerHeight-.5);
+layers.forEach(([el,d])=>{if(el)el.style.translate=`${x*d}px ${y*d}px`});
+},{passive:true});
 }
-
-// ===== v4 roaming bot, popup chat, backend-ready forms =====
 const API_BASE=(window.CLIENTFLOW_API_BASE||localStorage.getItem('clientflow_api_base')||'http://localhost:8000').replace(/\/$/,'');
 const bot=document.getElementById('roamBot'),bubble=document.getElementById('botBubble'),panel=document.getElementById('chatPanel'),msgs=document.getElementById('chatMsgs');
 const sectionLines=[
- ['top','Hello! I am the ClientFlow Bot. Click me and ask a question.'],
- ['work','These are the real AI products Haseeb built. Ask me about any of them.'],
- ['systems','Website, booking, AI chat and automation — a complete system for your business.'],
- ['about','Haseeb Rasool — Founder & CEO, ClientFlow AI.'],
- ['lab','New AI tools and experiments are built in the Lab.'],
- ['contact','Want a demo? Fill in the form or chat with me.']
+['top','Hello! I am the ClientFlow Bot. Click me and ask a question.'],
+['work','These are the real AI products Haseeb built. Ask me about any of them.'],
+['systems','Website, booking, AI chat and automation — a complete system for your business.'],
+['about','Haseeb Rasool — Founder & CEO, ClientFlow AI.'],
+['lab','New AI tools and experiments are built in the Lab.'],
+['contact','Want a demo? Fill in the form or chat with me.']
 ];
 let bubbleTimer;
 function say(text){if(panel.classList.contains('open'))return;bubble.textContent=text;bubble.classList.remove('hide');clearTimeout(bubbleTimer);bubbleTimer=setTimeout(()=>bubble.classList.add('hide'),5200)}
 const sideObserver=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const idx=sectionLines.findIndex(x=>x[0]===e.target.id);if(idx<0)return;const left=idx%2===1;bot.classList.toggle('left',left);bubble.classList.toggle('left',left);if(!panel.classList.contains('open'))say(sectionLines[idx][1])})},{threshold:.28});
 sectionLines.forEach(([id])=>{const el=id==='top'?document.querySelector('.hero'):document.getElementById(id);if(el){el.id=id;sideObserver.observe(el)}});
 let _st=false;addEventListener('scroll',()=>{if(_st)return;_st=true;requestAnimationFrame(()=>{_st=false;const h=document.documentElement;document.getElementById('progress').style.transform='scaleX('+(h.scrollTop/(h.scrollHeight-h.clientHeight))+')'})},{passive:true});
-let _mt=false,_mx=0,_my=0;addEventListener('mousemove',e=>{_mx=e.clientX;_my=e.clientY;if(_mt)return;_mt=true;requestAnimationFrame(()=>{_mt=false;const g=document.getElementById('cursorGlow');g.style.transform='translate('+(_mx-180)+'px,'+(_my-180)+'px)'})},{passive:true});
+let _mt=false,_mx=0,_my=0;if(matchMedia('(pointer:fine)').matches)addEventListener('mousemove',e=>{_mx=e.clientX;_my=e.clientY;if(_mt)return;_mt=true;requestAnimationFrame(()=>{_mt=false;const g=document.getElementById('cursorGlow');g.style.transform='translate('+(_mx-180)+'px,'+(_my-180)+'px)'})},{passive:true});
 function addMsg(text,who='bot'){const d=document.createElement('div');d.className='msg '+who;d.textContent=text;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d}
 function localAnswer(q){q=q.toLowerCase();
- if(/price|cost|charge|fee|kitna|rate/.test(q))return 'The price depends on the scope of the system. First you see a working demo and plan, then you get a clear quote. Share your business details in the form below.';
- if(/website|booking|appointment|clinic|salon/.test(q))return 'ClientFlow can build your website with online booking, service pages, WhatsApp enquiries and a customer follow-up system — so customers reach you directly.';
- if(/chatbot|chat|rag|whatsapp|automation|n8n/.test(q))return 'The AI chatbot answers from your business information, collects leads and guides customers towards a booking or order. Automation handles the repetitive work by itself.';
- if(/restaurant|cafe|food|order|foodpanda/.test(q))return 'For a restaurant or cafe, we can build a commission-free website of your own, a QR menu and a direct WhatsApp ordering system.';
- if(/demo|start|shuru/.test(q))return 'For a demo, fill in the form in the contact section or email your business name and what you need to growthwithhaseeb.ai@gmail.com. You will get a working demo plan first.';
- if(/haseeb|ceo|founder|kaun/.test(q))return 'Haseeb Rasool is the Founder & CEO of ClientFlow AI and an AI Engineer. His products include CareerPath AI, Offline Viva Coach, Gaze Tracker and AI Object Detection.';
- if(/product|careerpath|viva|gaze|vision/.test(q))return 'Real products: CareerPath AI, Plan-to-Code Robot, Offline Viva Coach, Gaze Tracker, AI Object Detection and Marks Prediction API. All of them are covered in the Work section of this page.';
- if(/salam|hello|hi|assalam/.test(q))return 'Hello! I am the ClientFlow Bot. Website, booking, AI chatbot, automation or a demo — what can I help you with?';
- return 'ClientFlow AI builds website + booking, AI chatbot/RAG, automation, commission-free ordering and computer-vision systems for businesses. Tell me what type of business you run and I will suggest the exact system.'}
+if(/price|cost|charge|fee|kitna|rate/.test(q))return 'The price depends on the scope of the system. First you see a working demo and plan, then you get a clear quote. Share your business details in the form below.';
+if(/website|booking|appointment|clinic|salon/.test(q))return 'ClientFlow can build your website with online booking, service pages, WhatsApp enquiries and a customer follow-up system — so customers reach you directly.';
+if(/chatbot|chat|rag|whatsapp|automation|n8n/.test(q))return 'The AI chatbot answers from your business information, collects leads and guides customers towards a booking or order. Automation handles the repetitive work by itself.';
+if(/restaurant|cafe|food|order|foodpanda/.test(q))return 'For a restaurant or cafe, we can build a commission-free website of your own, a QR menu and a direct WhatsApp ordering system.';
+if(/demo|start|shuru/.test(q))return 'For a demo, fill in the form in the contact section or email your business name and what you need to growthwithhaseeb.ai@gmail.com. You will get a working demo plan first.';
+if(/haseeb|ceo|founder|kaun/.test(q))return 'Haseeb Rasool is the Founder & CEO of ClientFlow AI and an AI Engineer. His products include CareerPath AI, Offline Viva Coach, Gaze Tracker and AI Object Detection.';
+if(/product|careerpath|viva|gaze|vision/.test(q))return 'Real products: CareerPath AI, Plan-to-Code Robot, Offline Viva Coach, Gaze Tracker, AI Object Detection and Marks Prediction API. All of them are covered in the Work section of this page.';
+if(/salam|hello|hi|assalam/.test(q))return 'Hello! I am the ClientFlow Bot. Website, booking, AI chatbot, automation or a demo — what can I help you with?';
+return 'ClientFlow AI builds website + booking, AI chatbot/RAG, automation, commission-free ordering and computer-vision systems for businesses. Tell me what type of business you run and I will suggest the exact system.'}
 async function askBot(q){addMsg(q,'me');const t=addMsg('','bot typing');t.innerHTML='<i></i><i></i><i></i>';
- try{const ctl=new AbortController();setTimeout(()=>ctl.abort(),1400);const r=await fetch(API_BASE+'/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q}),signal:ctl.signal});if(!r.ok)throw 0;const d=await r.json();t.className='msg bot';t.textContent=d.reply;document.getElementById('botStatus').textContent='Online · backend connected'}
- catch(e){await new Promise(r=>setTimeout(r,550));t.className='msg bot';t.textContent=localAnswer(q)}
- msgs.scrollTop=msgs.scrollHeight}
+try{const ctl=new AbortController();setTimeout(()=>ctl.abort(),1400);const r=await fetch(API_BASE+'/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q}),signal:ctl.signal});if(!r.ok)throw 0;const d=await r.json();t.className='msg bot';t.textContent=d.reply;document.getElementById('botStatus').textContent='Online · backend connected'}
+catch(e){await new Promise(r=>setTimeout(r,550));t.className='msg bot';t.textContent=localAnswer(q)}
+msgs.scrollTop=msgs.scrollHeight}
 let greeted=false;
 function openChat(){panel.classList.toggle('left',bot.classList.contains('left'));document.getElementById('chatBackdrop').classList.add('open');document.body.classList.add('lock');panel.classList.add('open');clearTimeout(bubbleTimer);bubble.classList.add('hide');bot.style.opacity='0';bot.style.pointerEvents='none';if(!greeted){greeted=true;requestAnimationFrame(()=>{addMsg('Hello! I am the ClientFlow Bot 🤖\nWebsite, booking, AI chatbot, automation or a free demo — what do you need?');msgs.scrollTop=0})}setTimeout(()=>document.getElementById('chatInput').focus(),250)}
 function closeChat(){document.getElementById('chatBackdrop').classList.remove('open');document.body.classList.remove('lock');panel.classList.remove('open');bot.style.opacity='1';bot.style.pointerEvents='auto';say('I am right here. Click me if you have another question.')}
@@ -678,12 +318,10 @@ document.querySelectorAll('[data-q]').forEach(b=>b.addEventListener('click',()=>
 addEventListener('keydown',e=>{if(e.key==='Escape')closeChat()});
 function toast(text){const t=document.getElementById('toast');t.textContent=text;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3600)}
 document.getElementById('leadForm').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,data=Object.fromEntries(new FormData(f)),st=document.getElementById('leadStatus');st.textContent='Sending…';
- try{const ctl=new AbortController();setTimeout(()=>ctl.abort(),2500);const r=await fetch(API_BASE+'/api/leads',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),signal:ctl.signal});if(!r.ok)throw 0;const d=await r.json();st.textContent='Request received ✓ Reference: '+d.reference;toast('Your request has been saved in the ClientFlow backend ✓');f.reset()}
- catch(err){const queue=JSON.parse(localStorage.getItem('clientflow_leads')||'[]');queue.push({...data,created_at:new Date().toISOString()});localStorage.setItem('clientflow_leads',JSON.stringify(queue));st.textContent='The backend is not live yet — your request has been saved on this device. Your email app is opening as well.';location.href='mailto:growthwithhaseeb.ai@gmail.com?subject='+encodeURIComponent('ClientFlow AI Demo Request — '+data.business)+'&body='+encodeURIComponent(`Name: ${data.name}\nBusiness: ${data.business}\nContact: ${data.contact}\nService: ${data.service}\n\n${data.message}`)}
+try{const ctl=new AbortController();setTimeout(()=>ctl.abort(),2500);const r=await fetch(API_BASE+'/api/leads',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),signal:ctl.signal});if(!r.ok)throw 0;const d=await r.json();st.textContent='Request received ✓ Reference: '+d.reference;toast('Your request has been saved in the ClientFlow backend ✓');f.reset()}
+catch(err){const queue=JSON.parse(localStorage.getItem('clientflow_leads')||'[]');queue.push({...data,created_at:new Date().toISOString()});localStorage.setItem('clientflow_leads',JSON.stringify(queue));st.textContent='The backend is not live yet — your request has been saved on this device. Your email app is opening as well.';location.href='mailto:growthwithhaseeb.ai@gmail.com?subject='+encodeURIComponent('ClientFlow AI Demo Request — '+data.business)+'&body='+encodeURIComponent(`Name: ${data.name}\nBusiness: ${data.business}\nContact: ${data.contact}\nService: ${data.service}\n\n${data.message}`)}
 });
 setTimeout(()=>say(sectionLines[0][1]),700);
-
-// ===== v5 full popup + detail modal + live clock =====
 const backdrop=document.getElementById('chatBackdrop');
 backdrop.addEventListener('click',closeChat);
 addEventListener('resize',()=>{if(panel.classList.contains('open'))msgs.scrollTop=msgs.scrollHeight});
@@ -705,7 +343,7 @@ document.querySelector('[data-close-detail]').addEventListener('click',closeDeta
 addEventListener('keydown',e=>{if(e.key==='Escape')closeDetail()});
 function pkt(){const el=document.getElementById('pktClock');if(el)el.textContent=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Karachi',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date())}
 pkt();setInterval(pkt,30000);
-fetch(API_BASE+'/api/health').then(r=>{if(r.ok)document.getElementById('botStatus').textContent='Online · backend connected'}).catch(()=>{document.getElementById('botStatus').textContent='Online · instant answers'});
+const _ao=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)));document.querySelectorAll('section,.marquee').forEach(el=>_ao.observe(el));
 document.addEventListener('visibilitychange',()=>document.body.classList.toggle('paused',document.hidden));
 </script>
 </body>
