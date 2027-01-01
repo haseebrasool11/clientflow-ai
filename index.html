@@ -172,7 +172,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--muted);f
 .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 /* reveal */
-.rv{opacity:0;transform:translateY(34px);transition:opacity .85s cubic-bezier(.2,.8,.2,1),transform .85s cubic-bezier(.2,.8,.2,1)}
+.rv{opacity:1;transform:none}
 .rv.in{opacity:1;transform:none}
 @media(max-width:900px){.links{display:none}.numbers{grid-template-columns:repeat(2,1fr)}.grid,.about{grid-template-columns:1fr}.cover{min-height:400px}.xp .row{grid-template-columns:44px 1fr}.xp .when{grid-column:2}}
 @media(max-width:540px){.numbers{grid-template-columns:1fr}.hero{padding-top:128px}.metrics{gap:30px}}
@@ -326,8 +326,6 @@ body.lock #botBubble,body.lock #roamBot{opacity:0!important;visibility:hidden!im
 .orb{filter:none;opacity:.16;animation:none;background:radial-gradient(circle,rgba(13,148,136,.55),transparent 70%)}
 .vision .scan{animation:scanLite 3.4s ease-in-out infinite;top:0}
 @keyframes scanLite{0%,100%{transform:translateY(-90px)}50%{transform:translateY(420px)}}
-section{content-visibility:auto;contain-intrinsic-size:auto 700px}
-.hero{content-visibility:visible}
 .marquee .track{will-change:transform}
 body.paused *{animation-play-state:paused!important}
 @media(max-width:760px){
@@ -614,9 +612,6 @@ let si=0;setInterval(()=>{slides[si].classList.remove("on");dots[si].classList.r
 const wave=document.getElementById("wave");
 for(let i=0;i<26;i++){const b=document.createElement("i");b.style.height=(18+Math.abs(Math.sin(i*.7))*52)+"px";b.style.animationDelay=(i*0.07)+"s";wave.appendChild(b)}
 
-// reveal on scroll
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll(".rv").forEach(el=>io.observe(el));
 
 // animated counters
 const cio=new IntersectionObserver(es=>es.forEach(e=>{
